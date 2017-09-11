@@ -8,28 +8,28 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
 
 ## Sommaire
 
-[Cours 1](/cours01/cours01)
+[Cours 1](cours01)
   * Algorithmes et programmes
   * Qu'est-ce que Processing ?
   * Formes primitives
 
-[Cours 2](/cours02/cours02)
+[Cours 2](cours02)
   * Couleurs
   * Plus sur Processing
 
-[Cours 3](/cours03/cours03)
+[Cours 3](cours03)
   * Croquis dynamiques, `setup()` et `draw()`
   * Interaction avec la souris
 
-[Cours 4](/cours04/cours04)
+[Cours 4](cours04)
   * Mise en pratique
 
-[Cours 5](/cours05/cours05)
+[Cours 5](cours05)
   * Variables
   * Affectation
   * Variables internes
   * Développement incrémental
 
-[Cours 6](cours06/cours06)
+[Cours 6](cours06)
   * Nombres aléatoires
   * Mise en pratique
