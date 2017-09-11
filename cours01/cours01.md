@@ -28,7 +28,7 @@ répéter 100 fois
 
 **Exercice 1.2.** Écrire la recette de votre plat préféré sous forme d'algorithme. Commencer par décrire *les entrées* de l'algorithme : les ingrédients et le matériel utilisés. Proscrire des instructions ambiguës telles que « blanchir les tomates » ou « 10 min avant que ça soit prêt, saupoudrer au fromagé râpé ».
 
-![Algorithmes et cuisine](miam.png)
+![Algorithmes et cuisine](/cours01/miam.png)
 
 <small>Source [@bibcoline](https://twitter.com/bibcoline/status/885821875737284608)</small>
 
