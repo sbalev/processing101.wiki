@@ -40,7 +40,7 @@ noFill();
 rect(30, 30, 100, 100);
 ```
 
-![Exemple 2.1.](grayscale.png)
+![Exemple 2.1.](cours02/grayscale.png)
 
 ---
 
@@ -80,7 +80,7 @@ fill(255, 255, 255); // blanc
 rect(300, 100, 100, 100);
 ```
 
-![Exemple 2.2](rgb.png)
+![Exemple 2.2](cours02/rgb.png)
 
 ---
 
@@ -122,7 +122,7 @@ fill(63, 68, 68); // gris anthracite
 rect(550, 10, 50, 100);
 ```
 
-![Exemple 2.3.](10colors.png)
+![Exemple 2.3.](cours02/10colors.png)
 
 ---
 
@@ -155,7 +155,7 @@ fill(255, 0, 0, 63); // 25% opaque
 rect(0, 190, 300, 50);
 ```
 
-![Exemple 2.4.](alpha.png)
+![Exemple 2.4.](cours02/alpha.png)
 
 ---
 
@@ -222,7 +222,7 @@ line(200, 160, 200, 120);
 println("Processing ... please wait");
 ```
 
-![Chip](chip.png)
+![Chip](cours02/chip.png)
 
 À noter que pour dessiner l'antenne nous avons utilisé la fonction `strokeWeight()` qui permet de modifier l'épaisseur du contour.
 

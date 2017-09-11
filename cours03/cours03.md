@@ -38,7 +38,7 @@ Techniquement, `setup()` et `draw()` sont des fonctions. Pour l'instant on ne va
 > }
 > ```
 >
-> ![accolade](accolade.png)
+> ![accolade](cours03/accolade.png)
 >
 > <small>Source [geektionnerd](https://geektionnerd.net/accolade/)</small>
 >

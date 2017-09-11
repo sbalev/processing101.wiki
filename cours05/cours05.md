@@ -208,13 +208,13 @@ Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
 
 **Exercice 5.2.** Lorsque `cercleX` devient trop grand, le cercle sort de la fenêtre en on ne le voit plus jamais. Pour prolonger notre plaisir, faisons-le revenir au bord gauche quand il quitte la fenêtre par le bord droit. Pour ce faire, on peut utiliser l'opérateur *modulo* (noté `%`) qui calcule le reste de la division de deux nombres. Comment partager 20 bananes entre 6 singes ? Il y aura 3 bananes par singe et il reste 2 bananes pour vous (20 = 3 * 6 + 2). Donc 20 % 6 vaut 2. Si vous avez 35 bananes et 7 singes, il n'y aura malheureusement rien pour vous (35 = 5 * 7 + 0) et donc 35 % 7 vaut 0. Notons que a % b est toujours entre 0 et b - 1. Utilisez cet opérateur pour que votre cercle reste toujours visible.
 
-![Exercice 5.3.](exo_05_02.gif)
+![Exercice 5.3.](cours05/exo_05_02.gif)
 
 ---
 
 **Exercice 5.3.** Faire le cercle grandir au lieu de se déplacer.
 
-![Exercice 5.3.](exo_05_03.gif)
+![Exercice 5.3.](cours05/exo_05_03.gif)
 
 ---
 
@@ -265,9 +265,9 @@ void keyPressed() {
 
 **Exercice 5.5.** En utilisant `width` et `height` reproduire le dessin suivant. Les formes doivent changer leur taille en fonction de la taille de la fenêtre. Autrement dit, le résultat doit être similaire, peu importe ce que vous spécifiez dans `size()`.
 
-![a](exo_05_05a.png)
-![b](exo_05_05b.png)
-![c](exo_05_05c.png)
+![a](cours05/exo_05_05a.png)
+![b](cours05/exo_05_05b.png)
+![c](cours05/exo_05_05c.png)
 
 ---
 

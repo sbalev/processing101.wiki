@@ -27,7 +27,7 @@ Notez bien qu'on utilise 7 et pas 6 comme borne supérieure car `random(a, b)` r
 
 Comment `random()` fait pour calculer ces nombres, utilise-t-il une sorte de dé électronique ? En réalité ces nombres ne sont pas tout à fait aléatoires. Ils sont calculés en utilisant des formules assez simples conçues de telle sorte que les séquences générées ressemblent à des séquences aléatoires. C'est pourquoi on appelle souvent ces nombres *pseudo-aléatoires*.
 
-![Random number](random_number.png)
+![Random number](cours06/random_number.png)
 
 <small>Source [xkcd](https://xkcd.com/221/)</small>
 
@@ -139,7 +139,7 @@ void keyPressed() {
 }
 ```
 
-![Unité dans la diversité](many_chips.png)
+![Unité dans la diversité](cours06/many_chips.png)
 
 ---
 
