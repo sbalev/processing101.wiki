@@ -42,7 +42,7 @@ Traditionnellement, on apprend les bases de la programmation en utilisant des la
 
 L'application *Processing* est un environnement de développement simplifié presque aussi facile à utiliser qu'un éditeur de texte. Il a des menus habituels permettant d'ouvrir et enregistrer des croquis (les programmes Processing sont appelés des croquis ou *sketches* en anglais) et d'autres fonctionnalités que nous allons découvrir progressivement. À noter également les deux boutons avec des pictogrammes aussi connus qu'on n'a pas besoin de les expliquer.
 
-![L'environnement Procesing](ProcessingIDE.png)
+![L'environnement Procesing](cours01/ProcessingIDE.png)
 
 ---
 
@@ -77,11 +77,11 @@ line(20, 20, 620, 460);
 
 La fenêtre qui s'ouvre lorsque l'on appuie sur le bouton :arrow_forward: est constituée de *pixels*. On peut l'imaginer comme une sorte de papier millimétré. Chaque pixel a des coordonnées *x* et *y* mais contrairement à la façon dont on représente habituellement un système de coordonnées cartésiennes, l'axe *y* pointe vers le bas et l'origine se trouve dans le coin supérieur gauche.
 
-![Système de coordonnées](coord.png)
+![Système de coordonnées](cours1/coord.png)
 
 C'est notre job de préciser quelles formes et quelles couleurs s'affichent sur ce canevas de pixels.
 
-![Computer problems](computer_problems.png)
+![Computer problems](cours1/computer_problems.png)
 
 <small>Source [xkcd](https://xkcd.com/722/)</small>
 
@@ -117,7 +117,7 @@ line(xa, ya, xb, yb);
 
 Ici les choses se compliquent légèrement car il y a plusieurs façons de spécifier un rectangle :
 
-![rectMode](rectMode.png)
+![rectMode](cours1/rectMode.png)
 
 Le mode par défaut est `CORNER`.
 
