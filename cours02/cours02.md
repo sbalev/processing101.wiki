@@ -84,7 +84,7 @@ rect(300, 100, 100, 100);
 
 ---
 
-**Exemple 2.3** Voici la palette de 10 couleurs que l'artiste Karel Martens a choisi pour les cabanes de la plage du Havre.
+**Exemple 2.3** Voici la palette de 10 couleurs que l'artiste Karel Martens a choisi pour [les cabanes de la plage du Havre](http://www.uneteauhavre2017.fr/fr/couleurs-sur-la-plage).
 
 ```java
 size(620, 120);
@@ -177,9 +177,15 @@ Ainsi le rouge va de 0 à 100, le vert de 0 à 500, le bleu de 0 à 10 et l'alph
 
 Finalement, sans entrer en détail, *Processing* supporte également des couleurs [HSB](https://fr.wikipedia.org/wiki/Teinte_saturation_lumi%C3%A8re).
 
+![Color models](cours02/color_models.png)
+
+<small>Source [xkcd](https://xkcd.com/1882/)</small>
+
 ## Introducing Chip
 
 Nous sommes enfin prêts à introduire *Chip*, notre petit robot qui va nous accompagner dans cette aventure. Nous allons assister à ces premiers pas, interagir avec lui et le voir grandir tout en apprenant les bases de la programmation.
+
+![Croquis de Chip](cours02/chip_sketch.jpg)
 
 ---
 
@@ -283,7 +289,7 @@ Rappelons que la documentation de *Processing* est accessible via `Aide\Document
 
 ---
 
-**Exercice 2.1** (à commencer en cours et à finir tout seul pour la prochaine séance)
+**Exercice 2.1**
 
 En s'inspirant de Chip et en utilisant tout ce que vous avez appris jusqu'à maintenant, créez votre propre « chose ». Soyez créatifs mais gardez votre dessin assez simple. Vous allez utiliser votre « chose » comme base de votre projet et pour refaire tous les exemples que nous faisons avec Chip. Cela vous permettra de mieux comprendre et renforcer les concepts de base de la programmation que nous allons introduire par la suite.
 

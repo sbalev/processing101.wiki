@@ -16,6 +16,7 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
 [Cours 2](cours02)
   * Couleurs
   * Plus sur Processing
+  * Mise en pratique
 
 [Cours 3](cours03)
   * Croquis dynamiques, `setup()` et `draw()`
