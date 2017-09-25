@@ -161,7 +161,7 @@ rect(0, 190, 300, 50);
 
 ### Intervalles personnalisés
 
-La couleur RGB avec composants entre 0 et 255 n'est pas la seule façon de représenter la couleur dans *Processing*. Dans la mémoire de l'ordinateur la couleur est toujours stocké dans 3 octets (ou 4 dans le cas de couleurs avec alpha). Mais *Processing* nous permet de penser aux couleurs différemment et se charge de traduire nos valeurs en nombres que l'ordinateur comprend. Si par exemple vous préférez des valeurs entre 0 et 100 (pourcentage), vous pouvez spécifier votre propre mode couleur :
+La couleur RGB avec composants entre 0 et 255 n'est pas la seule façon de représenter la couleur dans *Processing*. Dans la mémoire de l'ordinateur la couleur est toujours stockée dans 3 octets (ou 4 dans le cas de couleurs avec alpha). Mais *Processing* nous permet de penser aux couleurs différemment et se charge de traduire nos valeurs en nombres que l'ordinateur comprend. Si par exemple vous préférez des valeurs entre 0 et 100 (pourcentage), vous pouvez spécifier votre propre mode couleur :
 
 ```java
 colorMode(RGB, 100);
