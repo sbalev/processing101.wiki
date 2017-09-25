@@ -21,16 +21,14 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
 [Cours 3](cours03)
   * Croquis dynamiques, `setup()` et `draw()`
   * Interaction avec la souris
-
-[Cours 4](cours04)
   * Mise en pratique
 
-[Cours 5](cours05)
+[Cours 4](cours04)
   * Variables
   * Affectation
   * Variables internes
   * Développement incrémental
 
-[Cours 6](cours06)
+[Cours 5](cours05)
   * Nombres aléatoires
   * Mise en pratique

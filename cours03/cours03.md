@@ -1,6 +1,6 @@
 # Cours 3
 
-Si vous avez déjà joué un jeu vidéo, il ne vous a pas échappé que les choses se déroulent *dans le temps*. Le jeu commence par établir les conditions initiales : vous nommez votre héro, votre score de départ est zéro et vous commencez à niveau 1. Appelons cette partie du programme qui s'exécute une seule fois au début `setup()`. Après l'initialisation, vous commencez à jouer. À chaque instant, l'ordinateur vérifie ce que vous faites avec la souris et le clavier, fait des calculs en fonction de vos actions et met à jour l'image qui s'affiche sur l'écran. Appelons cette partie du programme `draw()`. Elle s'exécute *en boucle*, encore et encore, idéalement au moins 30 fois par seconde pour une animation lisse.
+Si vous avez déjà joué un jeu vidéo, il ne vous a pas échappé que les choses se déroulent *dans le temps*. Le jeu commence par établir les conditions initiales : vous nommez votre héro, votre score de départ est zéro et vous commencez à niveau 1. Appelons cette partie du programme qui s'exécute une seule fois au début `setup()`. Après l'initialisation, vous commencez à jouer. À chaque instant, l'ordinateur vérifie ce que vous faites avec la souris et le clavier, fait des calculs en fonction de vos actions et met à jour l'image qui s'affiche sur l'écran. Appelons cette partie du programme `draw()`. Elle s'exécute *en boucle*, encore et encore, idéalement au moins 30 fois par seconde pour une animation fluide.
 
 ---
 
@@ -171,7 +171,7 @@ void draw() {
 >  // mise à jour de la fenêtre - une instruction qu'on ne voit pas
 > }
 > ```
-
+>
 > Cette technique s'appelle *double buffering*.
 
 On peut pousser cette idée plus loin et faire un dessin plus complexe suivre la souris.
@@ -357,5 +357,9 @@ void mousePressed() {
     println("Je suis sur (" + mouseX + ", " + mouseY + ")");
 }
 ```
+
+---
+
+**Exercice 3.6.** Reprendre le dessin statique de l'Exercice 2.1. Rendre votre « chose » dynamique en la faisant interagir avec la souris. Cette interaction peut inclure des formes qui suivent la souris, qui changent leur couleur et leur taille en fonction de la souris, etc.
 
 ---
