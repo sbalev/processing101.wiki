@@ -360,6 +360,18 @@ void mousePressed() {
 
 ---
 
-**Exercice 3.6.** Reprendre le dessin statique de l'Exercice 2.1. Rendre votre « chose » dynamique en la faisant interagir avec la souris. Cette interaction peut inclure des formes qui suivent la souris, qui changent leur couleur et leur taille en fonction de la souris, etc.
+**Exercice 3.6.** Dessiner un rectangle qui reste dans le centre de la fenêtre mais dont la taille varie en fonction de la position de la souris (le curseur coïncide avec l'un des sommets du rectangle). *Indication* : utiliser la fonction `abs()`.
+
+---
+
+**Exercice 3.7.** Dessiner un cercle qui reste dans le centre de la fenêtre et dont la taille change en fonction de la position de la souris (le curseur est sur le contour du cercle). *Indication* : utiliser la fonction `dist()`.
+
+---
+
+**Exercice 3.8.** Faire en sorte que la couleur du fond de la fenêtre change en fonction de la position *x* de la souris en variant de noir quand le curseur est à gauche à blanc quand le curseur est à droite. *Indication* : utiliser `colorMode()`.
+
+---
+
+**Exercice 3.9.** Reprendre le dessin statique de l'Exercice 2.1. Rendre votre « chose » dynamique en la faisant interagir avec la souris. Cette interaction peut inclure des formes qui suivent la souris, qui changent leur couleur et leur taille en fonction de la souris, etc.
 
 ---
