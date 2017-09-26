@@ -251,7 +251,7 @@ void draw() {
 
 *Indications :*
 
- * la fonction `strokeWidth()` permet de changer l'épaisseur du contour ;
+ * la fonction `strokeWeight()` permet de changer l'épaisseur du contour ;
  * la fonction `dist()` calcule la distance entre deux points.
 
 ---
