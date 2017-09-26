@@ -222,7 +222,7 @@ void draw() {
 
 ---
 
-**Exercice 3.3.** Modifier l'exemple précédent pour que la tête de Chip suit la souris avec le reste de son corps.
+**Exercice 3.3.** Modifier l'exemple précédent pour que la tête de Chip suive la souris avec le reste de son corps.
 
 ---
 
