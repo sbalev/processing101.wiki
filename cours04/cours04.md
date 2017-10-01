@@ -228,7 +228,7 @@ Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
 
 *Indications :*
   * Utiliser une variable pour l'angle des rayons.
-  * Comment change angle lorsque `cercleX` est incrémenté ?
+  * Comment change l'angle lorsque `cercleX` est incrémenté ?
   * Utiliser les fonctions `sin()` et `cos()`.
 
 ---
