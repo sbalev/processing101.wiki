@@ -222,6 +222,17 @@ Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
 
 ---
 
+**Exercice 4.5.** Transformer le cercle en roue en ajoutant des rayons.
+
+![Exercice 4.5.](cours04/exo_04_O5.gif)
+
+*Indications :*
+  * Utiliser une variable pour l'angle des rayons.
+  * Comment change angle lorsque `cercleX` est incrémenté ?
+  * Utiliser les fonctions `sin()` et `cos()`.
+
+---
+
 ## Variables internes
 
 *Processing* possède plusieurs variables internes qui contiennent des informations utiles. En nommant vos propres variables, il faut éviter les noms déjà utilisés par les variables internes. Voici la liste des variables internes le plus souvent utilisées. Il y en a d'autres qu'on peut trouver dans la documentation.
@@ -263,7 +274,7 @@ void keyPressed() {
 
 ---
 
-**Exercice 4.5.** En utilisant `width` et `height` reproduire le dessin suivant. Les formes doivent changer leur taille en fonction de la taille de la fenêtre. Autrement dit, le résultat doit être similaire, peu importe ce que vous spécifiez dans `size()`.
+**Exercice 4.6.** En utilisant `width` et `height` reproduire le dessin suivant. Les formes doivent changer leur taille en fonction de la taille de la fenêtre. Autrement dit, le résultat doit être similaire, peu importe ce que vous spécifiez dans `size()`.
 
 ![a](cours04/exo_04_05a.png)
 ![b](cours04/exo_04_05b.png)
