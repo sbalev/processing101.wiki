@@ -202,7 +202,7 @@ Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
 
 ---
 
-**Exercice 4.1.** Modifier Exemple 4.4. pour que le cercle descend sur la diagonale de la fenêtre.
+**Exercice 4.1.** Modifier Exemple 4.4. pour que le cercle descende sur la diagonale de la fenêtre.
 
 ---
 
@@ -212,13 +212,13 @@ Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
 
 ---
 
-**Exercice 4.3.** Faire le cercle grandir au lieu de se déplacer.
+**Exercice 4.3.** Faire grandir le cercle au lieu de se déplacer.
 
 ![Exercice 4.3.](cours04/exo_04_03.gif)
 
 ---
 
-**Exercice 4.4.** Faire le cercle grandir tout en suivant la souris.
+**Exercice 4.4.** Faire grandir le cercle tout en suivant la souris.
 
 ---
 
