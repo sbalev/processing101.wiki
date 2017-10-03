@@ -222,9 +222,13 @@ Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
 
 ---
 
-**Exercice 4.5.** Transformer le cercle en roue en ajoutant des rayons.
+**Exercice 4.5.** Faire varier progressivement la couleur du cercle de noir à blanc.
 
 ![Exercice 4.5.](cours04/exo_04_05.gif)
+
+**Exercice 4.6.** Transformer le cercle en roue en ajoutant des rayons.
+
+![Exercice 4.6.](cours04/exo_04_06.gif)
 
 *Indications :*
   * Utiliser une variable pour l'angle des rayons.
@@ -274,11 +278,11 @@ void keyPressed() {
 
 ---
 
-**Exercice 4.6.** En utilisant `width` et `height` reproduire le dessin suivant. Les formes doivent changer leur taille en fonction de la taille de la fenêtre. Autrement dit, le résultat doit être similaire, peu importe ce que vous spécifiez dans `size()`.
+**Exercice 4.7.** En utilisant `width` et `height` reproduire le dessin suivant. Les formes doivent changer leur taille en fonction de la taille de la fenêtre. Autrement dit, le résultat doit être similaire, peu importe ce que vous spécifiez dans `size()`.
 
-![a](cours04/exo_04_06a.png)
-![b](cours04/exo_04_06b.png)
-![c](cours04/exo_04_06c.png)
+![a](cours04/exo_04_07a.png)
+![b](cours04/exo_04_07b.png)
+![c](cours04/exo_04_07c.png)
 
 ---
 
