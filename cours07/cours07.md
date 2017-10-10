@@ -42,7 +42,7 @@ Prenons un autre exemple :
 
 > Si la souris est dans le tiers gauche **OU** dans le tiers droit, dessiner un fond blanc.
 
-Bien qu'on peut faire ceci avec
+Bien qu'on puisse faire ceci avec
 
 ```java
 if (mouseX < width / 3) {
