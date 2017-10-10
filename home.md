@@ -32,3 +32,13 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
 [Cours 5](cours05)
   * Nombres aléatoires
   * Mise en pratique
+
+[Cours 6](cours06)
+  * Expressions booléennes
+  * Conditionnelles : `if`, `if else`, `else if`
+  * `constrain()`
+
+[Cours 7](cours07)
+* Opérateurs logiques
+* Variables booléennes
+* Éléments d'interface graphique : *rollover*, bouton poussoir, bouton interrupteur
