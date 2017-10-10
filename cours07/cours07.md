@@ -10,7 +10,7 @@ Hourra ! Mais parfois, réaliser simplement une tâche en fonction d'une conditi
 
 > Si ma température dépasse 38 **OU** que je deviens vert, alors aller chez le docteur.
 
-> Si je suis piqué par une abeille **ET** que je suis allergique aux abeilles, alors allez chez le docteur.
+> Si je suis piqué par une abeille **ET** que je suis allergique aux abeilles, alors aller chez le docteur.
 
 Nous aurons très souvent besoin de faire la même chose en programmation :
 
