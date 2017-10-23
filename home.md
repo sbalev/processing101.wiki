@@ -39,6 +39,11 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * `constrain()`
 
 [Cours 7](cours07)
-* Opérateurs logiques
-* Variables booléennes
-* Éléments d'interface graphique : *rollover*, bouton poussoir, bouton interrupteur
+  * Opérateurs logiques
+  * Variables booléennes
+  * Éléments d'interface graphique : *rollover*, bouton poussoir, bouton interrupteur
+
+[Cours 8](cours08)
+  * Mouvement : changement de direction, vitesse et accélération, mouvement périodique
+  * Notre premier jeu vidéo
+  * Mise en pratique
