@@ -219,7 +219,7 @@ position = position + vitesse
 
 Autrement dit, la vitesse est le taux de variation de la position.
 
-La gravité est la force d'attraction de la Terre. C'est elle qui fait les objets qui tombent *accélérer* vers le sol. Pour coder la gravité, il nous faut ajouter à notre balle le concept d'accélération (qui peut être causé par la gravité ou par d'autres forces). C'est elle qui fait augmenter ou baisser la vitesse. Autrement dit, l'accélération est le taux de variation de la vitesse (qui est le taux de variation de la position). Nous avons besoin juste d'une ligne de code supplémentaire :
+La gravité est la force d'attraction de la Terre. C'est elle qui fait *accélérer* les objets qui tombent vers le sol. Pour coder la gravité, il nous faut ajouter à notre balle le concept d'accélération (qui peut être causé par la gravité ou par d'autres forces). C'est elle qui fait augmenter ou baisser la vitesse. Autrement dit, l'accélération est le taux de variation de la vitesse (qui est le taux de variation de la position). Nous avons juste besoin d'une ligne de code supplémentaire :
 
 ```
 vitesse = vitesse + accélération
@@ -317,9 +317,9 @@ void draw() {
 
 ## Un jeu débile
 
-Nous avons suffisamment de bagage pour programmer notre premier jeu vidéo en *Processing* ! L'idée est de faire Chip bouger son antenne et crever des ballons avec. Comme d'habitude, nous avons utilisé l'approche du *développent incrémental*, mais cette fois nous n'expliquerons pas les étapes intermédiaires et nous ne donnerons que le résultat final. À vous de décrypter le code et de comprendre son fonctionnement. Après tout, le métier de développeur consiste autant à écrire du code qu'à lire et comprendre le code écrit par d'autres (d'où l'importance des commentaires).
+Nous avons suffisamment de bagage pour programmer notre premier jeu vidéo en *Processing* ! L'idée est de faire bouger l'antenne de Chip pour crever des ballons avec. Comme d'habitude, nous avons utilisé l'approche du *développent incrémental*, mais cette fois nous n'expliquerons pas les étapes intermédiaires et nous ne donnerons que le résultat final. À vous de décrypter le code et de comprendre son fonctionnement. Après tout, le métier de développeur consiste autant à écrire du code qu'à lire et comprendre le code écrit par d'autres (d'où l'importance des commentaires).
 
-On utilise quelques fonctions pas encore vus en cours, n'hésitez pas à consulter leur documentation et à poser des questions à votre chargé de TP si les choses ne sont pas claires.
+On utilise quelques fonctions pas encore vues en cours, n'hésitez pas à consulter leur documentation et à poser des questions à votre chargé de TP si les choses ne sont pas claires.
 
 ---
 **Exemple 8.6.** Notre premier jeu
@@ -460,8 +460,8 @@ void draw() {
 ---
 
 **Exercice 8.4.** En utilisant les variables et conditionnelles, modifiez le comportement de votre dessin. Quelques idées :
- * Faites des objets bouger ou changer de taille. Que se passe-t-il lorsque ces objets arrivent au bord de la fenêtre ou atteignent une certaine taille ?
- * Faites des éléments changer d'apparence lorsque vous passez la souris dessus.
+ * Faites bouger des objets ou faites les changer de taille. Que se passe-t-il lorsque ces objets arrivent au bord de la fenêtre ou atteignent une certaine taille ?
+ * Faites changer l'apparence des éléments changer lorsque vous passez la souris dessus.
  * Utilisez des boutons pour contrôler des objets.
  * Pourquoi ne pas programmer votre propre jeu vidéo qui met en place tous ces éléments ?
 
