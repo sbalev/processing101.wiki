@@ -47,3 +47,8 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Mouvement : changement de direction, vitesse et accélération, mouvement périodique
   * Notre premier jeu vidéo
   * Mise en pratique
+
+[Cours 9](cours09)
+  * Boucles et itérations
+  * La boucle `while`
+  * Conditions d'arrêt
