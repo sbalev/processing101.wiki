@@ -52,3 +52,8 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Boucles et itérations
   * La boucle `while`
   * Conditions d'arrêt
+
+[Cours 10](cours10)
+  * La boucle `for`
+  * Variables globales et locales, portée, d'une variable
+  * Boucles dans la boucle principale
