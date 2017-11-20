@@ -470,12 +470,24 @@ void draw() {
 
 ---
 
-**Exercice 10.5.** Crééz une grille de carrés chacun colorés aléatoirement en utilisant la boucle `for`. Indice : Vous aurez besoin de *deux* boucles `for`. Réécrivez cet exercice avec la boucle `while`.
+**Exercice 10.5.** Créez une grille de carrés chacun colorés aléatoirement en utilisant la boucle `for`. Indice : Vous aurez besoin de *deux* boucles `for`. Réécrivez cet exercice avec la boucle `while`.
 
 ![carrés multicolores](cours10/exercice_10_06.png)
 
 ---
 
-**Exercice 10.6.** Ajoutez *quelque-chose* à votre créature en utilisant une boucle `for` ou `while`. Y-a-t'il des éléments de votre créature qui pourraient être réécris plus efficacement avec une boucle ?
+**Exercice 10.6.** Dessinez un damier de taille `N x N`, où `N` est une constante symbolique :
+
+```java
+final int N = ___;
+```
+
+La case en bas à gauche doit être toujours noire. Votre sketch doit marcher pour différentes valeurs de `N` en ne changeant que la ligne ci-dessus. Il doit également marcher pour différentes tailles de la fenêtre en ne changeant que les paramètres de `size()`.
+
+N = 8 ![8x8](cours10/8x8.png) N = 11 ![11x11](cours10/11x11.png)
+
+---
+
+**Exercice 10.7.** Ajoutez *quelque-chose* à votre créature en utilisant une boucle `for` ou `while`. Y-a-t'il des éléments de votre créature qui pourraient être réécris plus efficacement avec une boucle ?
 
 ---
