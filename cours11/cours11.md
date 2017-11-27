@@ -395,26 +395,7 @@ En revanche, il est important de nous focaliser sur la capacité à *passer* des
 
 ---
 
-**Exercice 11.4.** Voici une fonction qui prend trois paramètres et écrit leur somme sur la console. Écrivez le code permettant d'appeler la fonction.
-
-```java
-void sum(int a, int b, int c) {
-  int total = a + b + c;
-  println(total);
-}
-```
-
----
-
-**Exercice 11.5.** Problème inverse ! Cette fonction prend deux arguments, les multiplie entre eux et affiche le résultat. Écrivez la fonction correspondante à l'appel.
-
-```java
-multiply(5.2, 9.0);
-```
-
----
-
-**Exercice 11.6.** Voici le code de notre balle rebondissante, mais la balle s'est transformée en voiture ! Il manque quelques instructions pour faire fonctionner le programme. Remplissez-les. Notez au passage que les variables régissant le déplacement de la balle/voiture sont renommées en `globalX` et `globalY` pour ne pas occasionner de confusion avec les variables `x` et `y` en argument de `dessineVoiture()`.
+**Exercice 11.4.** Voici le code de notre balle rebondissante, mais la balle s'est transformée en voiture ! Il manque quelques instructions pour faire fonctionner le programme. Remplissez-les. Notez au passage que les variables régissant le déplacement de la balle/voiture sont renommées en `globalX` et `globalY` pour ne pas occasionner de confusion avec les variables `x` et `y` en argument de `dessineVoiture()`.
 
 ```java
 int globalX = 0;
@@ -464,7 +445,11 @@ void rebondir() {
 ```
 ---
 
-**Exercice 11.7.** Définir une fonction `dessineRoue()` permettant de simplifier le code de dessin de roues :
+**Exercice 11.5.** Utilisez la fonction 'dessineVoiture()' pour faire une voiture qui se déplace avec la souris.
+
+---
+
+**Exercice 11.6.** Définir une fonction `dessineRoue()` permettant de simplifier le code de dessin de roues :
 
 ```java
 dessineRoue(x, y, -1, -1, decalage);
@@ -474,7 +459,7 @@ dessineRoue(x, y,  1,  1, decalage);
 ```
 ---
 
-**Exercice 11.8** Reprenons l'exercice 10.5 en essayant de l'écrire de façon modulaire. Voici une fonction qui dessine un carré de couleur aléatoire :
+**Exercice 11.7.** Reprenons l'exercice 10.5 en essayant de l'écrire de façon modulaire. Voici une fonction qui dessine un carré de couleur aléatoire :
 
 ```java
 void dessineCarre(int x, int y, int taille) {
@@ -500,7 +485,7 @@ void dessineGrille(int tailleCarre) {
 
 ---
 
-**Exercice 11.9.** Voici une fonction qui dessine un œil :
+**Exercice 11.8.** Voici une fonction qui dessine un œil :
 
 ```java
 void dessineOeil(float x, float y, float taille, color couleur) {
