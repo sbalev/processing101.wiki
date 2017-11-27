@@ -445,7 +445,7 @@ void rebondir() {
 ```
 ---
 
-**Exercice 11.5.** Utilisez la fonction 'dessineVoiture()' pour faire une voiture qui se déplace avec la souris.
+**Exercice 11.5.** Utilisez la fonction `dessineVoiture()` pour faire une voiture qui se déplace avec la souris.
 
 ---
 
@@ -469,19 +469,19 @@ void dessineCarre(int x, int y, int taille) {
 }
 ```
 
-1. En utilisant la fonction précédente, écrire une fonction permettant de dessiner une ligne de la grille :
+1. En utilisant la fonction `dessineCarre()`, écrire une fonction permettant de dessiner une ligne de la grille :
 ```java
 void dessineLigne(int y, int tailleCarre) {
   ...
 }
 ```
-2. En utilisant la fonction précédente, écrire une fonction permettant de dessiner la grille :
+2. En utilisant la fonction `dessineLigne()`, écrire une fonction permettant de dessiner la grille :
 ```java
 void dessineGrille(int tailleCarre) {
   ...
 }
 ```
-3. Appeler la fonction précédente dans `draw()`.
+3. Appeler la fonction `dessineGrille()` dans `draw()`.
 
 ---
 
