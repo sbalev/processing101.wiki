@@ -293,7 +293,7 @@ void draw() {
 
 ---
 
-## Exercices complémentaires / préparation d'examen
+## Exercices supplémentaires / préparation d'examen
 
 ---
 
