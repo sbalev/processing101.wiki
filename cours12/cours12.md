@@ -319,7 +319,7 @@ doit dessiner quelque chose comme :
 
 ---
 
-**Exercice 12.5.** Voici un sketch qui modélise une situation délicate impliquant une voiture et un piéton.
+**Exercice 12.5.** Voici un sketch qui modélise une situation délicate impliquant une voiture autonome et un piéton.
 
 ```java
 float xPieton, yPieton;
@@ -409,7 +409,7 @@ void draw() {
 boolean pietonVivant = true;
 ```
 
-2. Réparez l'auto-pilote de la voiture pour qu'il s'arrête devant le piéton et évite ce genre de tragédies. *Attention*, une voiture ne peut pas s'arrêter instantanément, mais vous êtes autorisés à utiliser la fonction `freiner()`.  
+2. Réparez le pilote automatique de la voiture pour qu'il s'arrête devant le piéton et évite ce genre de tragédies. *Attention*, une voiture ne peut pas s'arrêter instantanément, mais vous êtes autorisés à utiliser la fonction `freiner()`.  
   ![IA en action](cours12/voiture3.gif)
 
 ---
