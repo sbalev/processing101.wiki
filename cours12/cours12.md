@@ -216,7 +216,7 @@ float distance(float x1, float y1, float x2, float y2) {
 
 ---
 
-**Exercice 12.2.** Écrivez une fonction qui prend un argument `f` en degrés Fahrenheit et calcule sa valeur en degrés Celsius. La formule est la suivante `C = (F - 32) * (5.0/9.0)`.
+**Exercice 12.2.** Écrivez une fonction qui prend un argument `f` en degrés Fahrenheit et calcule sa valeur en degrés Celsius. La formule est la suivante `c = (f - 32) * 5.0 / 9.0`.
 
 ```java
 ___ fahrenheitVersCelsius(float ___) {
