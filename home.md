@@ -67,3 +67,11 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Passage de paramètres
   * Valeurs de retour
   * Préparation d'examen
+
+[Cours 13](cours13)
+  * Introduction à la Programmation Orientée Objet
+    * Classes et objets
+    * Variables d'instance et méthodes
+  * Définition d'une classe
+  * Instanciation et utilisation d'objets
+  * Constructeurs avec arguments
