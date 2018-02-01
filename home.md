@@ -75,3 +75,9 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Définition d'une classe
   * Instanciation et utilisation d'objets
   * Constructeurs avec arguments
+
+[Cours 14](cours14)
+  * Réorganisation du code en classes
+  * Utilisation de plusieurs classes dans une application
+  * Arguments et variables d'instance de type objet
+  * Mise en pratique
