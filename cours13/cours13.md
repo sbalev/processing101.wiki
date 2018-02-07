@@ -307,7 +307,7 @@ L'initialisation d'un objet est un peu plus compliquée. Au lieu d'affecter une 
 maVoiture = new Voiture();
 ```
 
-L'opérateur `new` crée un nouvel objet et l'initialise. Pour ce faire, il appelle le *constructeur* de la classe, la fonction spéciale `Voiture()` que nous avons écrit. Ce constructeur initialise les champs de nouvel objet et s'assure que la nouvelle voiture est prête à démarrer.
+L'opérateur `new` crée un nouvel objet et l'initialise. Pour ce faire, il appelle le *constructeur* de la classe, la fonction spéciale `Voiture()` que nous avons écrit. Ce constructeur initialise les champs du nouvel objet et s'assure que la nouvelle voiture est prête à démarrer.
 
 Une autre différence importante est que si vous oubliez d'initialiser une variable de type primitif, *Processing* va lui affecter une valeur par défaut (zéro pour les types numériques, `false` pour les booléens). La valeur par défaut des objets est `null`. `null` signifie rien. Rien du tout. Même pas zéro. Un néant absolu. Un vide interstellaire. Si votre sketch plante avec une erreur `NullPointerException` (et c'est une erreur très commune), la cause est très probablement un oubli d'initialisation.
 

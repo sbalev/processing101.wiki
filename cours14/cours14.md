@@ -388,7 +388,7 @@ Le code complet en 4 fichiers est disponible dans le dépôt principal.
 
 ---
 
-**Exercice 14.1.** (à rendre)
+**Exercice 14.1.**
 
 Reprenez un de vos anciens projets et faites un *refactoring* de votre code.
 
@@ -396,5 +396,7 @@ Reprenez un de vos anciens projets et faites un *refactoring* de votre code.
   * Allez plus loin et faites au moins deux classes.
   * Ajoutez des constructeurs avec arguments à vos classes et instanciez deux ou plusieurs objets avec des propriétés différentes.
   * Animez ces objets depuis le programme principal et faites-les interagir.
+
+*Devoir à rendre sur [Euréka](https://eureka.univ-lehavre.fr/course/view.php?id=2176)*
 
 ---
