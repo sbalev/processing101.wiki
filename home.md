@@ -81,3 +81,11 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Utilisation de plusieurs classes dans une application
   * Arguments et variables d'instance de type objet
   * Mise en pratique
+
+[Cours 15](cours15)
+  * Tableaux
+    * Stocker ensemble plusieurs valeurs du même type
+    * Déclarer, créer et initialiser un tableau
+    * Parcourir un tableau en utilisant des boucles
+  * Exemple interactif : serpent
+  
