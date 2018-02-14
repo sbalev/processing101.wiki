@@ -215,6 +215,8 @@ Vaisseau[] vaisseaux = new Vaisseau[n*2 + 3];   // Une expression pour définir 
   5. `int n = (5 * 6)/ 2; float[] nombres = new float[n = 5];`
   6. `int n = 5; Chip[] chips = new Chip[n * 10];`
 
+---
+
 Nous avons appris à *déclarer* puis à *créer* un tableau. Mais quel est le contenu de ce dernier ?
 
 ## Initialiser un tableau
@@ -259,7 +261,8 @@ La solution à nos soucis consiste à *itérer* sur les éléments du tableau. D
 
 Considérez le problème suivant :
 
-*(A) créez un tableau de 1000 nombres réels. (B) Initialisez chacun des éléments par une valeur réelle aléatoire entre 0 et 10.*
+* (A) Créez un tableau de 1000 nombres réels.
+* (B) Initialisez chacun des éléments par une valeur réelle aléatoire entre 0 et 10.
 
 Pour la partie A, nous savons déjà faire :
 
@@ -311,7 +314,7 @@ Et une boucle `for` nous permettrait d'être encore plus concis :
 
 ```java
 for (int n = 0; n < 1000; n++) {
-    valeurs[n] = random(0, 10);
+  valeurs[n] = random(0, 10);
 }
 ```
 
@@ -347,8 +350,6 @@ for (int i = 0; i < valeurs.length; i++) {
 }
 ```
 
----
-
 Ici nous remettons le tableau à zéro en affectant à chaque case la valeur 0.
 
 ---
@@ -363,36 +364,39 @@ int[] nombres = {5, 4, 2, 7, 6, 8, 5, 2, 8, 14};
 
 * Mettez au carré chaque nombre.
 
-```java
-for (int i ___; i < ___; i++) {
-  ___[i] = ___ * ___;
-}
-```
+    ```java
+    for (int i ___; i < ___; i++) {
+      ___[i] = ___ * ___;
+    }
+    ```
 
 * Ajoutez un nombre aléatoire entre 0 et 10 à chaque nombre.
 
-```java
-__________
-   ___ += int(___);
-   ___
-```
+    ```java
+    __________{
+       ___ += int(___);
+       ___
+     }
+    ```
 
 * Ajoutez à chaque nombre le nombre qui le suit directement dans le tableau. Sautez la dernière case !
 
-```java
-for (int i = 0; i < ___; i++) {
-    ___ += ___ [___];
-}
-```
+    ```java
+    for (int i = 0; i < ___; i++) {
+        ___ += ___ [___];
+    }
+    ```
 
 * Calculez la somme de tous les nombres du tableau.
 
-```java
-___ ___ = ___;
-for (int i = 0; i < nombres.length; i++) {
-    ___ += ___;
-}
-```
+    ```java
+    ___ ___ = ___;
+    for (int i = 0; i < nombres.length; i++) {
+        ___ += ___;
+    }
+    ```
+
+---
 
 ## Un exemple simple : snake
 
