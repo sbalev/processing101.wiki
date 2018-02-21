@@ -134,7 +134,7 @@ void draw() {
 
 ---
 
-**Exercice 16.1.** Changez l'exemple précédent pour qu'il dessine et fait bouger 200 voitures. Combien de changements avez-vous fait ?
+**Exercice 16.1.** Changez l'exemple précédent pour qu'il dessine et fasse bouger 200 voitures. Combien de changements avez-vous fait ?
 
 ---
 
