@@ -88,4 +88,13 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
     * Déclarer, créer et initialiser un tableau
     * Parcourir un tableau en utilisant des boucles
   * Exemple interactif : serpent
-  
+
+[Cours 16](cours16)
+  * Tableaux d'objets
+  * Tableaux comme variables d'instance
+  * Objets interactifs
+
+[Cours 17](cours17)
+  * Références
+  * Fonctions *Processing* sur les tableaux
+  * Mise en pratique
