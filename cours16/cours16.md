@@ -289,7 +289,7 @@ Ces fonctionnalités nous suffisent pour reproduire l'exemple 15.6.
 
 ---
 
-**Exemple 16.4.** Snake objet
+**Exemple 16.3.** Snake objet
 
 ```java
 Snake snake;
@@ -355,7 +355,7 @@ Avec toutes ces fonctionnalités, le fun peut commencer ! Dans l'exemple suivant
 
 ---
 
-**Exemple 16.3.** Leader et followers
+**Exemple 16.4.** Leader et followers
 
 ```java
 Snake leader;
