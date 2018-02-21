@@ -240,33 +240,230 @@ class Bande {
 
 ---
 
-**Exercice 16.3.** Et pourquoi se limiter à une seule voiture ? Maintenant qu'on maîtrise les tableaux, rien n'est impossible ! Invitez plusieurs voitures à la fête.
+
+# SerPOO
+
+Appliquons les bonnes pratiques que nous avons appris en cours 13 et 14 et transformons notre créature de l'exemple 15.6 en objet.
+
+```java
+class Snake {
+  int taille;
+  color couleur;
+  float[] xpos;
+  float[] ypos;
+
+  Snake(int taille, color couleur, float x0, float y0) {
+    this.taille = taille;
+    this.couleur = couleur;
+
+    xpos = new float[taille];
+    ypos = new float[taille];
+    for (int i = 0; i < taille; i++) {
+      xpos[i] = x0;
+      ypos[i] = y0;
+    }
+  }
+
+  void dessiner() {
+    noStroke();
+    for (int i = 0; i < taille; i++) {
+      fill(lerpColor(color(255), couleur, i / (taille - 1.0)));
+      ellipse(xpos[i], ypos[i], i, i);
+    }
+  }
+
+  void deplacer(float x, float y) {
+    for (int i = 0; i < taille - 1; i++) {
+      xpos[i] = xpos[i + 1];
+      ypos[i] = ypos[i + 1];
+    }
+    xpos[taille - 1] = x;
+    ypos[taille - 1] = y;
+  }
+}
+```
+
+Les deux tableaux `xpos` et `ypos` deviennent des attributs. On les crée et initialise dans le constructeur. Pour rendre notre classe réutilisable, on ajoute deux attributs, la couleur et la taille (le nombre de cercles qui constituent le corps). Dans `dessiner()` nous utilisons la fonction `lerpColor()` pour avoir une couleur qui passe progressivement de blanc pour la queue à `couleur` pour la tête. Finalement, `deplacer()` a deux arguments, la nouvelle position de la tête.
+
+Ces fonctionnalités nous suffisent pour reproduire l'exemple 15.6.
 
 ---
 
-**Exercice 16.4.** Écrivez une classe `Bouton` interrupteur. Un bouton doit savoir quand la souris est pressée dans la zone qui le représente et changer de couleur à ce moment. Créez des objets bouton de position, taille et couleur différents en utilisant un tableau de boutons. Avant de créer le code de l'onglet principal, esquissez la classe `Bouton`. Assumez que le bouton est éteint au démarrage. Voici un point de départ :
+**Exemple 16.4.** Snake objet
 
 ```java
-class Bouton {
-  float x;
-  float y;
-  float w;
-  float h;
-  boolean on;
+Snake snake;
 
-  Bouton(float x, float y, float w, float h) {
-    this.x = x;
-    this.y = y;
-    this.w = w;
-    this.h = h;
-    on = ___;
-  }
+void setup() {
+  size(800, 800);
+  snake = new Snake(50, color(255, 0, 0), 0, 0);
+}
 
-  ___
-  ___
-  ___
-  ...
+void draw() {
+  background(0);
+  snake.deplacer(mouseX, mouseY);
+  snake.dessiner();
 }
 ```
 
 ---
+
+Pour rendre notre créature autonome, ajoutons une vitesse et la possibilité de se déplacer vers une position donnée, sur le même principe que Chip de l'exemple 14.2.
+
+```java
+class Snake {
+  ...
+  float vitesse;
+  ...
+  void avancerVers(float x, float y) {
+    float xTete = xpos[taille - 1];
+    float yTete = ypos[taille - 1];
+    float d = dist(xTete, yTete, x, y);
+    float vx = vitesse * (x - xTete) / d;
+    float vy = vitesse * (y - yTete) / d;
+    deplacer(xTete + vx, yTete + vy);
+  }
+}
+```
+
+Ajoutons également des méthodes permettant de récupérer facilement la position de la tête et de la queue d'un objet.
+
+```java
+class Snake{
+  ...
+  float getXTete() {
+    return xpos[taille - 1];
+  }
+
+  float getYTete() {
+    return ypos[taille - 1];
+  }
+
+  float getXQueue() {
+    return xpos[0];
+  }
+
+  float getYQueue() {
+    return ypos[0];
+  }
+}
+```
+
+Des méthodes comme celles-ci permettant d'interroger un objet sur son état sont appelés *accesseurs*. Par convention leur nom commence par `get`. Des méthodes qui changent l'état d'un objet comme `deplacer()` et `avancerVers()` sont des *modificateurs*.
+
+Avec toutes ces fonctionnalités, le fun peut commencer ! Dans l'exemple suivant nous avons un leader contrôlé par la souris et un tableau de followers qui suivent le leader en toute autonomie.
+
+---
+
+**Exemple 16.3.** Leader et followers
+
+```java
+Snake leader;
+Snake[] followers = new Snake[10];
+
+void setup() {
+  size(800, 800);
+  leader = new Snake(50, color(255, 0, 0), 0, 0, 0);
+  for (int i = 0; i < followers.length; i++) {
+    followers[i] = new Snake(int(random(20, 80)),
+      color(random(255), random(255), random(255)), random(2, 10),
+      random(width), random(height));
+  }
+}
+
+void draw() {
+  background(0);
+  leader.deplacer(mouseX, mouseY);
+  leader.dessiner();
+
+  for (int i = 0; i < followers.length; i++) {
+    followers[i].avancerVers(leader.getXQueue(), leader.getYQueue());
+    followers[i].dessiner();
+  }
+}
+```
+
+```java
+class Snake {
+  int taille;
+  color couleur;
+  float vitesse;
+  float[] xpos;
+  float[] ypos;
+
+  Snake(int taille, color couleur, float vitesse, float x0, float y0) {
+    this.taille = taille;
+    this.couleur = couleur;
+    this.vitesse = vitesse;
+
+    xpos = new float[taille];
+    ypos = new float[taille];
+    for (int i = 0; i < taille; i++) {
+      xpos[i] = x0;
+      ypos[i] = y0;
+    }
+  }
+
+  void dessiner() {
+    noStroke();
+    for (int i = 0; i < taille; i++) {
+      fill(lerpColor(color(255), couleur, i / (taille - 1.0)));
+      ellipse(xpos[i], ypos[i], i, i);
+    }
+  }
+
+  // modificateurs
+  void deplacer(float x, float y) {
+    for (int i = 0; i < taille - 1; i++) {
+      xpos[i] = xpos[i + 1];
+      ypos[i] = ypos[i + 1];
+    }
+    xpos[taille - 1] = x;
+    ypos[taille - 1] = y;
+  }
+
+  void avancerVers(float x, float y) {
+    float xTete = xpos[taille - 1];
+    float yTete = ypos[taille - 1];
+    float d = dist(xTete, yTete, x, y);
+    float vx = vitesse * (x - xTete) / d;
+    float vy = vitesse * (y - yTete) / d;
+    deplacer(xTete + vx, yTete + vy);
+  }
+
+  // accesseurs
+  float getXTete() {
+    return xpos[taille - 1];
+  }
+
+  float getYTete() {
+    return ypos[taille - 1];
+  }
+
+  float getXQueue() {
+    return xpos[0];
+  }
+
+  float getYQueue() {
+    return ypos[0];
+  }
+}
+```
+
+---
+
+**Exercice 16.3.** Au lieu de suivre directement le leader, faites en sorte que chaque follower suive le follower précédent. Ainsi le troupeau se déplacera à la queue leu-leu.
+
+---
+
+**Exercice 16.4.** Débarrassez-vous du leader. Chaque individu suit l'individu précédent et le premier suit le dernier.
+
+---
+
+**Exercice 16.5** Implémentez des comportements plus complexes, par exemple des proies qui évitent un prédateur, un banc de poissons etc.
+
+---
+
+![24 Ohm snake](cours16/snakes.png)
+
+<small>Source [xkcd](https://xkcd.com/1604/)</small>
