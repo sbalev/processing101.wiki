@@ -176,7 +176,7 @@ void setup() {
 **Exercice 17.2** Dessinez un schéma (avec papier et crayon) permettant de visualiser un tableau d'objets dans la mémoire.
 
 ```java
-Ball balls = new Ball[3];
+Ball[] balls = new Ball[3];
 for (int i = 0; i < 3; i++) {
   balls[i] = new Ball(10 * i, 10 * i);
 }
