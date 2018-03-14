@@ -98,3 +98,11 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Références
   * Fonctions *Processing* sur les tableaux
   * Mise en pratique
+
+[Cours 18](Cours18)
+  * Algorithmes : de l'idée au code
+  * Conception orientée objet
+    * Décomposition d'un projet en parties (modules)
+    * Conception de classes pour chaque module
+    * Intégration des modules
+  * Exemple d'un projet plus complexe
