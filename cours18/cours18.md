@@ -1,7 +1,8 @@
 # Algorithmes
 
 >  Lavez, Rincez, Répétez.
-> --Inconnu
+>
+> --Inconnu--
 
 ## Où en sommes nous ? Où allons nous ?
 
@@ -71,8 +72,8 @@ int n = 10;
 int i = 0;
 
 while (i <= n) {
-    sum = sum + i;
-    i++;
+  sum = sum + i;
+  i++;
 }
 println(sum);
 ```
