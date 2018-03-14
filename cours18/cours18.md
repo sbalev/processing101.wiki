@@ -1,12 +1,13 @@
 # Algorithmes
 
->   Lavez, Rincez, Répétez.
+>  Lavez, Rincez, Répétez.
+> --Inconnu
 
 ## Où en sommes nous ? Où allons nous ?
 
 Notre ami Chip, ainsi que vos créatures ont fait du chemin ! Grâce à Chip nous avons appris les bases du dessin de formes en *Processing*. De là, Chip a appris à réagir à la souris, à bouger de manière autonome en utilisant des *variables*, à changer de direction avec des *conditionnelles*, à augmenter ses capacités et son corps avec des *boucles*, à organiser son code avec des *fonctions*, à encapsuler ses données dans des *objets* et, finalement à se dupliquer par l'intermédiaire de *tableaux*. Quelle aventure !
 
-Cependant, en ressortant de ce cours, il est peu probable que vous ayez uniquement envie de faire bouger des créatures alien sur votre écran, fussent-elles bien programmées (mais si c'est le cas, fort bien !).
+Cependant, en ressortant de ce cours, il est peu probable que vous ayez uniquement envie de faire bouger des robots sur votre écran, fussent-elles bien programmées (mais si c'est le cas, fort bien !).
 
 Ce qu'il nous faut faire désormais, consiste à faire une pause et considérer ce que nous avons appris et la façon dont cela peut nous aider à réaliser *ce que nous souhaitons faire*. Quelle est votre idée de la façon dont les *variables*, les *conditionnelles*, les *boucles*, les  *fonctions*, les *objets* peuvent vous aider à mener à bien vos projets ?
 
@@ -82,11 +83,15 @@ Cependant certaines idées sont trop complexes pour être réalisées en un uniq
 
 Bien entendu, au fil du développement de chacune des ces étapes nous aurons certainement des idées de modification. Mais cette façon de procéder est un bon guide pour arriver à un résultat sans (trop d') encombre.
 
+![Here to help](cours18/here_to_help.png)
+
+<small>Source [xkcd](https://xkcd.com/1831/)</small>
+
 ## Des idées au sous-parties
 
 Ainsi nous devons commencer par l'idée du programme que nous souhaitons réaliser. Décrivons donc notre jeu simple sous la forme d'un paragraphe :
 
-> Le but de ce jeu sera d'attraper des gouttes de pluie avant qu'elles ne touchent le sol. Suivant une fréquence qui dépendra d'un niveau de difficulté, une nouvelle goutte tombera du haut de l'écran suivant une position horizontal aléatoire et avec une vitesse verticale aléatoire. Le joueur doit attraper les gouttes de pluie avec la souris avec pour objectif de ne pas laisser une seule goutte toucher le bas de l'écran.
+> Le but de ce jeu sera d'attraper des gouttes de pluie avant qu'elles ne touchent le sol. Suivant une fréquence qui dépendra d'un niveau de difficulté, une nouvelle goutte tombera du haut de l'écran suivant une position horizontale aléatoire et avec une vitesse verticale aléatoire. Le joueur doit attraper les gouttes de pluie avec la souris avec pour objectif de ne pas laisser une seule goutte toucher le bas de l'écran.
 
 Maintenant, regardons si nous pouvons reprendre cette idée et la découper en parties plus petites. Comment procéder ? Nous pouvons déjà nous intéresser aux éléments du jeu : les gouttes et l'attrapeur. Ensuite nous pouvons nous intéresser au comportement de ces éléments. Par exemple nous aurons besoin d'un mécanisme de temporisation permettant de faire tomber des gouttes avec une fréquence donnée. Nous devrons enfin pouvoir déterminer si une goutte a été attrapée ou non.
 
@@ -99,7 +104,7 @@ Organisons ces parties un peu plus formellement :
 
 Les parties 1 à 3 peuvent être réalisées assez directement. Nous allons voir cependant que la partie 4 qui peut sembler simple devra à son tour être découpée en sous-parties plus simple pour la mener à bien. C'est une technique qui est souvent utile dans les projets complexes.
 
-Nous avons réalisé les parties 1 et 2 de notre plan d'action. Les sections suivantes réaliserons les parties 2.a, 2.b et 2.c pour chacune des sous parties : créer un algorithme en pseudo-code, l'implanter, et finir par une version orientée objet. Si nous réalisons correctement notre travail, ces classes seront directement utilisables pour être copiées dans le projet de jeu directement pour réaliser l'étape 3.
+Nous avons réalisé les parties 1 et 2 de notre plan d'action. Les sections suivantes réaliserons les parties 2.i, 2.ii et 2.iii pour chacune des sous parties : créer un algorithme en pseudo-code, l'implanter, et finir par une version orientée objet. Si nous réalisons correctement notre travail, ces classes seront directement utilisables pour être copiées dans le projet de jeu directement pour réaliser l'étape 3.
 
 ### L'attrapeur
 
@@ -110,7 +115,7 @@ C'est probablement la partie la plus facile à écrire. Savoir que notre pseudo-
 * Effacer le fond.
 * Dessiner une ellipse à la position de la souris.
 
-En code Processing cela donne :
+En code *Processing* cela donne :
 
 ---
 
@@ -342,7 +347,29 @@ if (b1.intersecte(b2)) {
 
 **Exemple 18.4.** Intersection de deux balles
 
-Le code complet est dans le dépôt principal.
+```java
+Balle b1, b2;
+
+void setup() {
+  size(400, 400);
+  b1 = new Balle(64);
+  b2 = new Balle(32);
+}
+
+void draw() {
+  if (b1.intersecte(b2)) {
+    background(255, 0, 0);
+  } else {
+    background(0);
+  }
+  b1.dessiner();
+  b2.dessiner();
+  b1.bouger();
+  b2.bouger();
+}
+```
+
+Le code complet de la classe `Balle` est dans le dépôt principal.
 
 ---
 
