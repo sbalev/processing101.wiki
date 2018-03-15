@@ -101,7 +101,7 @@ Organisons ces parties un peu plus formellement :
 * **Partie 1** -- Développer un programme avec un cercle contrôlé par la souris. Ce cercle serra l'attrapeur.
 * **Partie 2** -- Développer un programme qui teste si deux cercles sont en intersection. Cela permettra de savoir si l'attrapeur à pris une goutte au piège.
 * **Partie 3** -- Développer un programme qui exécute une fonction toutes les *N* secondes.
-* **Partie 4** -- Développer un programme avec des cercles qui "tombent" du haut de l'écran vers le bas. Ce seront les gouttes de pluies.
+* **Partie 4** -- Développer un programme avec des cercles qui "tombent" du haut de l'écran vers le bas. Ce seront les gouttes de pluie.
 
 Les parties 1 à 3 peuvent être réalisées assez directement. Nous allons voir cependant que la partie 4 qui peut sembler simple devra à son tour être découpée en sous-parties plus simple pour la mener à bien. C'est une technique qui est souvent utile dans les projets complexes.
 
