@@ -845,7 +845,7 @@ Le code complet des classes est dans le dépôt principal.
 
 ---
 
-**Exercice 18.5** Implantez un mécanisme de score pour le jeu. Le joueur commence avec 10 points. Pour chaque goutte qui atteint le bas de l'écran, le score est décrémenté de 1. Si 1000 gouttes sans que le score atteigne 0 un nouveau niveau commence avec des gouttes plus rapides. Si 10 gouttes atteignent le sol pendant un niveau, le joueur perd. Montrez le score sous la forme d'une pile de rectangles sur le côté de l'écran. *Ne cherchez pas à implanter toutes ces caractéristiques en une fois !!*
+**Exercice 18.10** Implantez un mécanisme de score pour le jeu. Le joueur commence avec 10 points. Pour chaque goutte qui atteint le bas de l'écran, le score est décrémenté de 1. Si 1000 gouttes sans que le score atteigne 0 un nouveau niveau commence avec des gouttes plus rapides. Si 10 gouttes atteignent le sol pendant un niveau, le joueur perd. Montrez le score sous la forme d'une pile de rectangles sur le côté de l'écran. *Ne cherchez pas à implanter toutes ces caractéristiques en une fois !!*
 
 ## Conclusion
 
