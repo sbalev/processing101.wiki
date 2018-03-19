@@ -169,7 +169,7 @@ class Chip {
 
   void avancerVers(float cibleX, float cibleY) {
     float d = dist(x, y, cibleX, cibleY);
-    if (d > vitesse) {
+    if (d >= vitesse) {
       x += vitesse * (cibleX - x) / d;
       y += vitesse * (cibleY - y) / d;
     }
