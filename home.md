@@ -99,10 +99,17 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Fonctions *Processing* sur les tableaux
   * Mise en pratique
 
-[Cours 18](Cours18)
+[Cours 18](cours18)
   * Algorithmes : de l'idée au code
   * Conception orientée objet
     * Décomposition d'un projet en parties (modules)
     * Conception de classes pour chaque module
     * Intégration des modules
   * Exemple d'un projet plus complexe
+
+[Cours 19](cours19)
+  * Tableaux à deux dimensions
+  * Applications :
+    * Jeux de plateau
+    * Modéliser un environnement en grille
+    * Triangle de Pascal
