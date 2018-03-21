@@ -543,7 +543,7 @@ L'affichage sur la console dans l'exercice précédent n'est pas très parlant. 
 
 Changez l'affichage et n'affichez plus les nombres mais seulement les cercles correspondant à des coefficients impairs. Ainsi vous pouvez diminuer le rayon des cercles et afficher des triangles beaucoup plus grands.
 
-![Triangle de Sierpiński](serpinski.png)
+![Triangle de Sierpiński](cours19/serpinski.png)
 
 La structure ainsi obtenue est une approximation d'une fractale connue sous le nom de [triangle de Sierpiński](https://fr.wikipedia.org/wiki/Triangle_de_Sierpi%C5%84ski).
 
