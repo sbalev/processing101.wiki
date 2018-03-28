@@ -467,6 +467,12 @@ Le code complet des classes `Monde` et `Chip` est dans le dépôt principal.
 
 ---
 
+**Exercice 19.5.** Organisez une chasse aux œufs pour Chip. Remplacez l'unique trésor par plusieurs œufs. Paramétrez leur probabilité d'apparition comme nous l'avons fait avec les obstacles. Ne connaissant pas le nombre des œufs, Chip doit explorer toutes les cellules du monde qu'il peut atteindre et ramasser tous les œufs qu'il trouve. Tenez à jour le nombre des œufs ramassés et visualisez la progression de Chip quelque part dans la zone de la fenêtre qui n'est pa occupée par le monde, par exemple :
+
+![œufs](cours19/eggs.png)
+
+---
+
 ## Triangle de Pascal
 
 Rappelons qu'un tableau à deux dimensions est un tableau dont chaque élément est un tableau. L'instruction
@@ -505,7 +511,7 @@ Pour illustrer ce propos, considérons le [triangle de Pascal](https://fr.wikipe
 
 ---
 
-**Exercice 19.5.** Complétez le code suivant pour générer le triangle de Pascal.
+**Exercice 19.6.** Complétez le code suivant pour générer le triangle de Pascal.
 
 ```java
 int n = 6;
@@ -529,7 +535,7 @@ for (int i = 0; i < n; i++) {
 
 ---
 
-**Exercice 19.6.**
+**Exercice 19.7.**
 
 L'affichage sur la console dans l'exercice précédent n'est pas très parlant. Faites un affichage graphique plus funky du triangle de Pascal, par exemple
 
@@ -537,7 +543,7 @@ L'affichage sur la console dans l'exercice précédent n'est pas très parlant. 
 
 ---
 
-**Exercice 19.7.** On ne s'intéresse pas aux valeurs exactes des coefficients dans le triangle mais seulement de leur parité. Faites les calculs modulo 2, ainsi chaque coefficient va devenir soit 0, soit 1.
+**Exercice 19.8.** On ne s'intéresse pas aux valeurs exactes des coefficients dans le triangle mais seulement de leur parité. Faites les calculs modulo 2, ainsi chaque coefficient va devenir soit 0, soit 1.
 
 ![Triangle de Pascal modulo 2](cours19/pascal_mod_2.png)
 
