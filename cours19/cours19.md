@@ -467,7 +467,7 @@ Le code complet des classes `Monde` et `Chip` est dans le dépôt principal.
 
 ---
 
-**Exercice 19.5.** Organisez une chasse aux œufs pour Chip. Remplacez l'unique trésor par plusieurs œufs. Paramétrez leur probabilité d'apparition comme nous l'avons fait avec les obstacles. Ne connaissant pas le nombre des œufs, Chip doit explorer toutes les cellules du monde qu'il peut atteindre et ramasser tous les œufs qu'il trouve. Tenez à jour le nombre des œufs ramassés et visualisez la progression de Chip quelque part dans la zone de la fenêtre qui n'est pa occupée par le monde, par exemple :
+**Exercice 19.5.** Organisez une chasse aux œufs pour Chip. Remplacez l'unique trésor par plusieurs œufs. Paramétrez leur probabilité d'apparition comme nous l'avons fait avec les obstacles. Ne connaissant pas le nombre des œufs, Chip doit explorer toutes les cellules du monde qu'il peut atteindre et ramasser tous les œufs qu'il trouve. Tenez à jour le nombre des œufs ramassés et visualisez la progression de Chip quelque part dans la zone de la fenêtre qui n'est pas occupée par le monde, par exemple :
 
 ![œufs](cours19/eggs.png)
 
