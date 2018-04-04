@@ -113,3 +113,8 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
     * Jeux de plateau
     * Modéliser un environnement en grille
     * Triangle de Pascal
+
+[Cours 20](cours20)
+  * Types abstraites de données : nombres complexes
+  * Application : ensembles de Mandelbrot et de Julia
+  * Manipulation de pixels
