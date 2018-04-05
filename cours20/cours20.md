@@ -902,7 +902,7 @@ On construit une suite *z<sub>n</sub>* ainsi :
 
 ---
 
-**Exercice 20.19.** Tracez la la suite *z<sub>n</sub>* en s'inspirant de l'exemple 20.1. Dessinez seulement des points qui correspondent aux membres de la suite, pas les lignes entre les membres consécutifs. Continuez jusqu'à l'infini, ne vous limitez pas à un nombre maximal d'itérations ni dans un cercle. Travaillez dans le carré du plan complexe délimité par *-5.1-0.1i* et *5.1+10.1i*. Utilisez les coefficients *a<sub>k</sub>*, *b<sub>k</sub>*, *c<sub>k</sub>* et les probabilités *p<sub>k</sub>* suivantes :
+**Exercice 20.19.** Tracez la la suite *z<sub>n</sub>* en s'inspirant de l'exemple 20.1. Dessinez seulement des points qui correspondent aux membres de la suite, pas les lignes entre les membres consécutifs. Continuez jusqu'à l'infini, ne vous limitez pas à un nombre maximal d'itérations ni dans un cercle. Dessinez le carré du plan complexe délimité par *-5.1-0.1i* et *5.1+10.1i*. Utilisez les coefficients *a<sub>k</sub>*, *b<sub>k</sub>*, *c<sub>k</sub>* et les probabilités *p<sub>k</sub>* suivantes :
 
 ```java
 Complexe[] a = {
