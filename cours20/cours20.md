@@ -890,15 +890,15 @@ class Mandelbrot {
 
 En itérant des suites de nombres complexes, on peut obtenir d'autres formes fractales intéressantes. Considérons les fonctions
 
-*f<sub>k</sub>(z) = a<sub>k</sub> + b<sub>k</sub>z&#773; + c<sub>k</sub>, k = 0 ... 3*
+*f(k,z) = a<sub>k</sub>z + b<sub>k</sub>z&#773; + c<sub>k</sub>*
 
-où *a<sub>k</sub>*, *b<sub>k</sub>* et *c<sub>k</sub>* sont des constantes complexes.
+où *k* est un entier entre 0 et 3, *z* est un complexe et *a<sub>k</sub>*, *b<sub>k</sub>* et *c<sub>k</sub>* sont des constantes complexes.
 
 On construit une suite *z<sub>n</sub>* ainsi :
   * On commence par *z<sub>0</sub> = 0*
   * Pour les membres suivants :
-    * On choisit au hasard une des fonctions *f<sub>k</sub>* avec probabilités *p<sub>k</sub>* (où *p<sub>k</sub>* sont des constantes, *p<sub>0</sub> + p<sub>1</sub> + p<sub>2</sub> + p<sub>3</sub> = 1*)
-    * *z<sub>n + 1</sub> = f<sub>k</sub>(z<sub>n</sub>)*
+    * On choisit au hasard un *k* avec probabilité *p<sub>k</sub>* (où *p<sub>k</sub>* sont des constantes, *p<sub>0</sub> + p<sub>1</sub> + p<sub>2</sub> + p<sub>3</sub> = 1*)
+    * *z<sub>n + 1</sub> = f(k, z<sub>n</sub>)*
 
 ---
 
@@ -931,7 +931,7 @@ float p[] = {0.01, 0.85, 0.07, 0.07};
 
 Si vous avez bien travaillé, votre récompense sera une jolie fougère qui apparaît progressivement devant vos yeux émerveillés.
 
-![Fougère](fern.png)
+![Fougère](cours20/fern.png)
 
 ---
 
