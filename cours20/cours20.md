@@ -898,7 +898,7 @@ On construit une suite *z<sub>n</sub>* ainsi :
   * On commence par *z<sub>0</sub> = 0*
   * Pour les membres suivants :
     * On choisit au hasard un *k* avec probabilité *p<sub>k</sub>* (où *p<sub>k</sub>* sont des constantes, *p<sub>0</sub> + p<sub>1</sub> + p<sub>2</sub> + p<sub>3</sub> = 1*)
-    * *z<sub>n + 1</sub> = f(k, z<sub>n</sub>)*
+    * *z<sub>n+1</sub> = f(k,z<sub>n</sub>)*
 
 ---
 
@@ -923,7 +923,7 @@ Complexe[] c = {
   new Complexe( 0.000,  0.000),
   new Complexe( 0.000,  1.600),
   new Complexe( 0.000,  1.600),
-  new Complexe( 0.000,  0.440),
+  new Complexe( 0.000,  0.440)
 };
 
 float p[] = {0.01, 0.85, 0.07, 0.07};
