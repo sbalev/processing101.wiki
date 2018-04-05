@@ -888,11 +888,11 @@ class Mandelbrot {
 
 ## Fougères
 
-En itérant des suites de nombres complexes, on peut obtenir d'autres formes fractales intéressantes. Considérons les fonctions
+En itérant des suites de nombres complexes, on peut obtenir d'autres formes fractales intéressantes. Considérons la fonction
 
 *f(k,z) = a<sub>k</sub>z + b<sub>k</sub>z&#773; + c<sub>k</sub>*
 
-où *k* est un entier entre 0 et 3, *z* est un complexe et *a<sub>k</sub>*, *b<sub>k</sub>* et *c<sub>k</sub>* sont des constantes complexes.
+où *k* est un entier entre 0 et 3, *z* est une variable complexe et *a<sub>k</sub>*, *b<sub>k</sub>* et *c<sub>k</sub>* sont des constantes complexes.
 
 On construit une suite *z<sub>n</sub>* ainsi :
   * On commence par *z<sub>0</sub> = 0*
