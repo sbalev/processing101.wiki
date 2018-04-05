@@ -116,5 +116,5 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
 
 [Cours 20](cours20)
   * Types abstraites de données : nombres complexes
-  * Application : ensembles de Mandelbrot et de Julia
+  * Application : fractales
   * Manipulation de pixels

@@ -886,7 +886,60 @@ class Mandelbrot {
 
 <small>Ensemble de Julia pour *c* = -0.8400188+0.22430387i</small>
 
-## Advanced topic: (not so) quick and dirty
+## Fougères
+
+En itérant des suites de nombres complexes, on peut obtenir d'autres formes fractales intéressantes. Considérons les fonctions
+
+*f<sub>k</sub>(z) = a<sub>k</sub> + b<sub>k</sub>z&#773; + c<sub>k</sub>, k = 0 ... 3*
+
+où *a<sub>k</sub>*, *b<sub>k</sub>* et *c<sub>k</sub>* sont des constantes complexes.
+
+On construit une suite *z<sub>n</sub>* ainsi :
+  * On commence par *z<sub>0</sub> = 0*
+  * Pour les membres suivants :
+    * On choisit au hasard une des fonctions *f<sub>k</sub>* avec probabilités *p<sub>k</sub>* (où *p<sub>k</sub>* sont des constantes, *p<sub>0</sub> + p<sub>1</sub> + p<sub>2</sub> + p<sub>3</sub> = 1*)
+    * *z<sub>n + 1</sub> = f<sub>k</sub>(z<sub>n</sub>)*
+
+---
+
+**Exercice 20.19.** Tracez la la suite *z<sub>n</sub>* en s'inspirant de l'exemple 20.1. Dessinez seulement des points qui correspondent aux membres de la suite, pas les lignes entre les membres consécutifs. Continuez jusqu'à l'infini, ne vous limitez pas à un nombre maximal d'itérations ni dans un cercle. Travaillez dans le carré du plan complexe délimité par *-5.1-0.1i* et *5.1+10.1i*. Utilisez les coefficients *a<sub>k</sub>*, *b<sub>k</sub>*, *c<sub>k</sub>* et les probabilités *p<sub>k</sub>* suivantes :
+
+```java
+Complexe[] a = {
+  new Complexe( 0.080,  0.000),
+  new Complexe( 0.850, -0.040),
+  new Complexe( 0.210,  0.245),
+  new Complexe( 0.045, -0.010)
+};
+
+Complexe[] b = {
+  new Complexe(-0.080,  0.000),
+  new Complexe( 0.000,  0.000),
+  new Complexe(-0.010, -0.015),
+  new Complexe(-0.195,  0.270)
+};
+
+Complexe[] c = {
+  new Complexe( 0.000,  0.000),
+  new Complexe( 0.000,  1.600),
+  new Complexe( 0.000,  1.600),
+  new Complexe( 0.000,  0.440),
+};
+
+float p[] = {0.01, 0.85, 0.07, 0.07};
+```
+
+Si vous avez bien travaillé, votre récompense sera une jolie fougère qui apparaît progressivement devant vos yeux émerveillés.
+
+![Fougère](fern.png)
+
+---
+
+**Exercice 20.20.** Jouez avec les différentes constantes magiques. Pouvez-vous générer d'autres formes intéressantes ?
+
+---
+
+# Advanced topic: (not so) quick and dirty
 
 À cause de la grande quantité de calculs nécessaire pour rendre chaque pixel, on sent que notre balade interactive dans les ensembles de Mandelbrot et Julia n'est pas très fluide. Pour quantifier cette notion de fluidité, faisons un « film » qui zoome sur une région intéressante de l'ensemble de Mandelbrot. Au bout de 100 images rendues nous allons nous arrêter et afficher la vitesse de rendu en images par seconde (fps).
 
@@ -1130,7 +1183,7 @@ On n'a pas besoin de changer le code qui utilise la classe `Mandelbrot` car nous
 Sans la classe `Complexe` le code est devenu beaucoup moins lisible et beaucoup plus difficile à maintenir, mais au moins est-ce que ça valait la peine ? En mesurant à nouveau la vitesse de rendu d'images nous avons constaté qu'elle est passée de 4 à 9 fps, soit plus que doublée.
 
 
-## Very advanced topic: quick and (not so) dirty
+# Very advanced topic: quick and (not so) dirty
 
 Il paraît difficile d'aller beaucoup plus vite car nous avons atteint les limites du processeur (CPU). Même avec la résolution modeste de 840x480, nous avons plus de 400 000 pixels à calculer. Avec une moyenne de 25 itérations par pixel, ça fait plus de 10 millions d'itérations pour rendre une seule image. Et si on pouvait calculer les couleurs de tous les pixels en *parallèle* ? Les cartes graphiques (GPU) sont conçues pour faire exactement ça. Elles sont équipées de beaucoup d'unités de calcul pas très puissantes, mais leur force est leur grand nombre. Lorsque vous jouez à un jeu vidéo gourmand en ressources, ces petites unités travaillent dur en concert. Elles exécutent toutes le même code, mais avec des données différentes pour calculer la couleur de chaque pixel sur votre écran et vous offrir une expérience fluide plus vraie que nature.
 
