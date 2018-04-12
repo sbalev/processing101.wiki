@@ -227,7 +227,7 @@ void branche(float x, float y, float h) {
 
 ---
 
-**Exercice 21.5.** Nous avons déjà généré un « labyrinthe » en exemple 19.4. Le problème avec la génération de murs complètement aléatoire est qu'on ne peut pas être sûr que toutes les cellules seront accessibles. Dans cet exercice nous allons utiliser la récursivité pour assurer l'accessibilité de toutes les cellules. Voici notre algorithme récursif en pseudo-code :
+**Exercice 21.5.** Nous avons déjà généré un « labyrinthe » dans l'exemple 19.4. Le problème avec la génération de murs complètement aléatoire est qu'on ne peut pas être sûr que toutes les cellules seront accessibles. Dans cet exercice nous allons utiliser la récursivité pour assurer l'accessibilité de toutes les cellules. Voici notre algorithme récursif en pseudo-code :
 
   * On commence par une grande chambre vide.
   * On trace un mur horizontal entre deux lignes de cellules et un mur vertical entre deux colonnes de cellules. Les positions des murs sont aléatoires.
