@@ -121,6 +121,26 @@ int factorielle(int n, float x, float y) {
 
 ---
 
+**Exercice 21.1.** Rappelons la définition de la suite de Fibonacci :
+
+> F<sub>0</sub> = F<sub>1</sub> = 0
+>
+> F<sub>n</sub> = F<sub>n-1</sub> + F<sub>n-2</sub>
+
+Complétez la fonction suivante qui calcule le n-ième membre de cette suite.
+
+```java
+int fibonacci(int n) {
+  if (___) {
+    return ___;
+  } else {
+    return ___;
+  }
+}
+```
+
+---
+
 Le même principe peut bien sûr s'appliquer aux graphismes avec des résultats intéressants. Regardez par exemple la fonction récursive suivante :
 
 ```java
@@ -171,13 +191,13 @@ void dessinerCercle(float x, float y, float taille) {
 
 ---
 
-**Exercice 21.1.** Reprenez l'exemple précédent et ajoutez deux lignes de code pour dessiner des cercles au dessus et en dessous. Vous devez obtenir quelque chose qui ressemble à ceci :
+**Exercice 21.2.** Reprenez l'exemple précédent et ajoutez deux lignes de code pour dessiner des cercles au dessus et en dessous. Vous devez obtenir quelque chose qui ressemble à ceci :
 
 ![Cercles récursifs](cours21/cercles2.png)
 
 ---
 
-**Exercice 21.2.** Complétez le code ci-dessous. Ce dernier génère le motif suivant :
+**Exercice 21.3.** Complétez le code ci-dessous. Ce dernier génère le motif suivant :
 
 ![Branches](cours21/branches.png)
 
@@ -201,13 +221,13 @@ void branche(float x, float y, float h) {
 
 ---
 
-**Exercice 21.3.** On désire réaliser une règle "récursive" divisant l'écran en deux, puis chacune de ces parties en deux, etc. comme l'indique la figure suivante :
+**Exercice 21.4.** On désire réaliser une règle "récursive" divisant l'écran en deux, puis chacune de ces parties en deux, etc. comme l'indique la figure suivante :
 
 ![Règle récursive](cours21/regle.png)
 
 ---
 
-**Exercice 21.4.** Nous avons déjà généré un « labyrinthe » en exemple 19.4. Le problème avec la génération de murs complètement aléatoire est qu'on ne peut pas être sûr que toutes les cellules seront accessibles. Dans cet exercice nous allons utiliser la récursivité pour assurer l'accessibilité de toutes les cellules. Voici notre algorithme récursif en pseudo-code :
+**Exercice 21.5.** Nous avons déjà généré un « labyrinthe » en exemple 19.4. Le problème avec la génération de murs complètement aléatoire est qu'on ne peut pas être sûr que toutes les cellules seront accessibles. Dans cet exercice nous allons utiliser la récursivité pour assurer l'accessibilité de toutes les cellules. Voici notre algorithme récursif en pseudo-code :
 
   * On commence par une grande chambre vide.
   * On trace un mur horizontal entre deux lignes de cellules et un mur vertical entre deux colonnes de cellules. Les positions des murs sont aléatoires.
@@ -288,7 +308,7 @@ Bien entendu on peut continuer longtemps :
 
 ---
 
-**Exercice 21.5.** À partir du squelette de code suivant, réalisez une carpette de Sierpiński. Ici au lieu de dessiner à chaque appel récursif, le dessin ne se réalise qu'à la fin.
+**Exercice 21.6.** À partir du squelette de code suivant, réalisez une carpette de Sierpiński. Ici au lieu de dessiner à chaque appel récursif, le dessin ne se réalise qu'à la fin.
 
 ```java
 void setup() {
