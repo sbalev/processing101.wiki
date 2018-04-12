@@ -123,7 +123,7 @@ int factorielle(int n, float x, float y) {
 
 **Exercice 21.1.** Rappelons la définition de la suite de Fibonacci :
 
-> F<sub>0</sub> = F<sub>1</sub> = 0
+> F<sub>0</sub> = F<sub>1</sub> = 1
 >
 > F<sub>n</sub> = F<sub>n-1</sub> + F<sub>n-2</sub>
 
