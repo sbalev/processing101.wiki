@@ -118,3 +118,9 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Types abstraites de données : nombres complexes
   * Application : fractales
   * Manipulation de pixels
+
+[Cours 21](cours21)
+  * Récursivité
+    * Récursivité
+      * Récursivité
+        * ...
