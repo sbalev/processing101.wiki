@@ -322,7 +322,7 @@ void draw() {
   stroke(0, 40, 160);
   // On commence au niveau 4, la condition d'arrêt stoppe la récursivité
   // au niveau 0.
-  tapisSierpinsky(0, 0, width, height, 4);
+  tapisSierpinski(0, 0, width, height, 4);
 }
 
 void tapisSierpinski(float x, float y, float w, float h, int niveau) {
