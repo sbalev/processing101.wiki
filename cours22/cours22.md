@@ -151,3 +151,5 @@ Le but de cet exercice est de développer un outil qui nous aidera à concevoir 
 Voici une installation possible avec 2 émetteurs et 34 miroirs qui couvre la totalité de la maison dans le fichier de l'exemple.
 
 ![Faisceaux](cours22/beams3.png)
+
+La source d'inspiration pour cet exercice est [ici](https://code.google.com/codejam/contest/5314486/dashboard#s=p2).
