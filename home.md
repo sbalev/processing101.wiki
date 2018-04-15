@@ -124,3 +124,6 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
     * Récursivité
       * Récursivité
         * ...
+
+[Cours 22](cours22)
+  * Exercices supplémentaires / préparation d'examen
