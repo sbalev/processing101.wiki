@@ -153,3 +153,10 @@ Voici une installation possible avec 2 émetteurs et 34 miroirs qui couvre la to
 ![Faisceaux](cours22/beams3.png)
 
 La source d'inspiration pour cet exercice est [ici](https://code.google.com/codejam/contest/5314486/dashboard#s=p2).
+
+
+## Mastermind
+
+Réalisez un jeu de [Mastermind](https://fr.wikipedia.org/wiki/Mastermind). La longueur du code, le nombre des couleurs et le nombre de tentatives doivent être paramétrables.
+  * Version facile : c'est l'utilisateur qui doit deviner le code.
+  * Version difficile : c'est l'ordinateur qui doit deviner le code.
