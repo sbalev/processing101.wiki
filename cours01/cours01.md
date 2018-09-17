@@ -4,7 +4,7 @@
 
 Le but de ce cours est d'introduire les bases de l'algorithmique et de la programmation. Les concepts de base seront introduits progressivement à l'aide de nombreux exemples et exercices.
 
-Un *algorithme* est une suite finie et non ambiguë d'instructions permettant de résoudre un problème particulier. En informatique, on utilise des *langages de programmation* pour formuler les algorithmes et produire des programmes qui les appliquent. Contrairement aux langues naturelles, les langages de programmation ont une syntaxe très restreinte et précise. Les instructions sont écrites de façon très détaillé et non ambiguë car les ordinateurs ne savent pas compléter las détails et résoudre les ambiguïtés. Un ordinateur sait faire des calculs très rapidement sans se fatiguer et sans faire des erreurs, mais n'est doté d'aucune intelligence ou connaissance.
+Un *algorithme* est une suite finie et non ambiguë d'instructions permettant de résoudre un problème particulier. En informatique, on utilise des *langages de programmation* pour formuler les algorithmes et produire des programmes qui les appliquent. Contrairement aux langues naturelles, les langages de programmation ont une syntaxe très restreinte et précise. Les instructions sont écrites de façon très détaillée et non ambiguë car les ordinateurs ne savent pas compléter les détails et résoudre les ambiguïtés. Un ordinateur sait faire des calculs très rapidement sans se fatiguer et sans faire des erreurs, mais n'est doté d'aucune intelligence ou connaissance.
 
 ---
 
