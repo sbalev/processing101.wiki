@@ -8,7 +8,7 @@ Un *algorithme* est une suite finie et non ambiguë d'instructions permettant de
 
 ---
 
-**Exercice 1.1.** Écrire un algorithme pour une tâche quotidienne, par exemple le brossage des dents. Imaginez que vous devez fournir des instructions à quelqu'un qui ne connaît pas du tout les brosses à dents, les dentifrices et les dents. Faire des instructions ridiculement simples et détaillées. Utiliser des mots comme « si », « sinon », « répéter » dans vos instructions. Par exemple :
+**Exercice 1.1.** Écrivez un algorithme pour une tâche quotidienne, par exemple le brossage des dents. Imaginez que vous devez fournir des instructions à quelqu'un qui ne connaît pas du tout les brosses à dents, les dentifrices et les dents. Faites des instructions ridiculement simples et détaillées. Utilisez des mots comme « si », « sinon », « répéter » dans vos instructions. Par exemple :
 
 ```
 tant que la température de l'eau n'est pas 22°C
@@ -26,7 +26,7 @@ répéter 100 fois
 
 ---
 
-**Exercice 1.2.** Écrire la recette de votre plat préféré sous forme d'algorithme. Commencer par décrire *les entrées* de l'algorithme : les ingrédients et le matériel utilisés. Proscrire des instructions ambiguës telles que « blanchir les tomates » ou « 10 min avant que ça soit prêt, saupoudrer au fromagé râpé ».
+**Exercice 1.2.** Écrivez la recette de votre plat préféré sous forme d'algorithme. Commencez par décrire *les entrées* de l'algorithme : les ingrédients et le matériel utilisés. Proscrire des instructions ambiguës telles que « blanchir les tomates » ou « 10 min avant que ça soit prêt, saupoudrer au fromage râpé ».
 
 ![Algorithmes et cuisine](cours01/miam.png)
 
@@ -46,11 +46,11 @@ L'application *Processing* est un environnement de développement simplifié pre
 
 ---
 
-**Exercice 1.3.** Lancer *Processing*. Appuyer sur le bouton :arrow_forward:. Que se passe-t-il ?
+**Exercice 1.3.** Lancez *Processing*. Appuyez sur le bouton :arrow_forward:. Que se passe-t-il ?
 
 ---
 
-**Exercice 1.4.** Ouvrir un des exemples fournis avec *Processing*. Menu `Fichier/Exemples/Topics/Drawing/ContinuousLines`. Exécuter. Jeter un œil sur le code. Pouvez-vous expliquer comment ça marche ?
+**Exercice 1.4.** Ouvrez un des exemples fournis avec *Processing*. Menu `Fichier/Exemples/Topics/Drawing/ContinuousLines`. Exécutez. Jetez un œil sur le code. Pouvez-vous expliquer comment ça marche ?
 
 ---
 
@@ -127,18 +127,18 @@ Quand on est à l'aise avec les rectangles, dessiner une ellipse devient simple.
 
 ---
 
-**Exercice 1.5.** Dans une fenêtre de taille 600x400 dessiner un rectangle de largeur 300 et hauteur 200 centré dans la fenêtre. Dessiner un cercle de rayon 50 dont le centre coïncide avec le sommet supérieur gauche du rectangle.
+**Exercice 1.5.** Dans une fenêtre de taille 600x400 dessinez un rectangle de largeur 300 et hauteur 200 centré dans la fenêtre. Dessinez les diagonales du rectangle. Dessinez un cercle de rayon 50 dont le centre coïncide avec le sommet supérieur gauche du rectangle.
 
 ---
 
-**Exercice 1.6.** Dans votre éditeur de code, double-cliquer sur le mot `rect` pour le sélectionner. Utiliser le menu `Aide\Chercher dans la documentation` ou le raccourci `Ctrl+Maj+F` pour accéder à la documentation de cette fonction. La documentation est votre amie, n'hésitez pas à la consulter !
+**Exercice 1.6.** Dans votre éditeur de code, double-cliquez sur le mot `rect` pour le sélectionner. Utilisez le menu `Aide\Chercher dans la documentation` ou le raccourci `Ctrl+Maj+F` pour accéder à la documentation de cette fonction. La documentation est votre amie, n'hésitez pas à la consulter !
 
 ---
 
-**Exercice 1.7.** Utiliser la documentation (menu `Aide\Documentation` pour apprendre à dessiner d'autres formes primitives : `arc()`, `triangle()` et `quad()`.
+**Exercice 1.7.** Utilisez la documentation (menu `Aide\Documentation` pour apprendre à dessiner d'autres formes primitives : `arc()`, `triangle()` et `quad()`.
 
 ---
 
-**Exercice 1.8.** Dessiner un objet simple de votre choix en utilisant les formes primitives que vous avez appris.
+**Exercice 1.8.** Dessinez un objet simple de votre choix en utilisant les formes primitives que vous avez apprises.
 
 ---
