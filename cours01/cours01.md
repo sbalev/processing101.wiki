@@ -135,7 +135,7 @@ Quand on est à l'aise avec les rectangles, dessiner une ellipse devient simple.
 
 ---
 
-**Exercice 1.7.** Utilisez la documentation (menu `Aide\Documentation` pour apprendre à dessiner d'autres formes primitives : `arc()`, `triangle()` et `quad()`.
+**Exercice 1.7.** Utilisez la documentation (menu `Aide\Documentation`) pour apprendre à dessiner d'autres formes primitives : `arc()`, `triangle()` et `quad()`.
 
 ---
 
