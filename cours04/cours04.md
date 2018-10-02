@@ -187,14 +187,14 @@ Que se passe-t-il ? Rappelons que `draw()` s'exécute en boucle.
   1. On initialise cercleX à 0
   2. On exécute `setup()` qui ouvre une fenêtre de 200x200
   3. On exécute `draw()`
-    * on dessine un cercle en (cercleX, cercleY) -> (0, 100)
-    * cercleX = 0 + 1 = 1
+      * on dessine un cercle en (cercleX, cercleY) -> (0, 100)
+      * cercleX = 0 + 1 = 1
   4. On exécute `draw()`
-    * on dessine un cercle en (cercleX, cercleY) -> (1, 100)
-    * cercleX = 1 + 1 = 2
+      * on dessine un cercle en (cercleX, cercleY) -> (1, 100)
+      * cercleX = 1 + 1 = 2
   5. On exécute `draw()`
-    * on dessine un cercle en (cercleX, cercleY) -> (2, 100)
-    * cercleX = 2 + 1 = 3
+      * on dessine un cercle en (cercleX, cercleY) -> (2, 100)
+      * cercleX = 2 + 1 = 3
   6. Et ainsi de suite
 
 Ainsi le cercle se déplace de gauche à droite sur la fenêtre.
