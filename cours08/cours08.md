@@ -467,6 +467,4 @@ void draw() {
 
 Vous pouvez vous inspirer des exemples vus en cours, mais surtout utilisez votre imagination pour appliquer les techniques acquises jusqu'à maintenant !
 
-*Devoir à rendre sur [Euréka](https://eureka.univ-lehavre.fr/course/view.php?id=2176)*
-
 ---
