@@ -63,7 +63,7 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Modularité
   * Arguments
 
-[Cours 12](cours12) (2 séances)
+[Cours 12](cours12)
   * Passage de paramètres
   * Valeurs de retour
   * Préparation d'examen
