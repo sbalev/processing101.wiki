@@ -397,6 +397,4 @@ Reprenez un de vos anciens projets et faites un *refactoring* de votre code.
   * Ajoutez des constructeurs avec arguments à vos classes et instanciez deux ou plusieurs objets avec des propriétés différentes.
   * Animez ces objets depuis le programme principal et faites-les interagir.
 
-*Devoir à rendre sur [Euréka](https://eureka.univ-lehavre.fr/course/view.php?id=2176)*
-
 ---
