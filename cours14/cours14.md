@@ -244,7 +244,7 @@ Nous les avons gardé pour la fin car nous voulons montrer une chose importante 
 ```java
 class Chip {
   ...
-  avancerVers(Cible cible) {
+  void avancerVers(Cible cible) {
     avancerVers(cible.x, cible.y);
   }
 }
