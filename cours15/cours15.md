@@ -212,7 +212,7 @@ Vaisseau[] vaisseaux = new Vaisseau[n*2 + 3];   // Une expression pour définir 
   2. `float[] nombres = new float[5 + 6];`
   3. `int n = 5; float[] nombres = new int[n];`
   4. `float n = 5.2; Voiture[] voitures = new Voiture[n];`
-  5. `int n = (5 * 6)/ 2; float[] nombres = new float[n = 5];`
+  5. `int n = (5 * 6)/ 2; float[] nombres = new float[n + 5];`
   6. `int n = 5; Chip[] chips = new Chip[n * 10];`
 
 ---
