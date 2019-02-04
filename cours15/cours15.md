@@ -542,7 +542,9 @@ Complétez le sketch pour tracer le nombre d'occurrences sous forme d'histogramm
 ![Histogramme](cours15/histo_random.png)
 ---
 
-**Exercice 15.7.** On peut initialiser un tableau en lisant les valeurs à partir d'un fichier. Le fichier [notes.txt](cours15/notes.txt) contient vos notes de l'examen de *Processing*. Créez un nouveau sketch et à l'intérieur de son répertoire, créez un sous-répertoire `data`. Téléchargez ce fichier dedans. On peut lire le contenu de ce fichier ainsi :
+**Exercice 15.7.** DataViz 101
+
+On peut initialiser un tableau en lisant les valeurs à partir d'un fichier. Le fichier [notes.txt](cours15/notes.txt) contient vos notes de l'examen de *Processing*. Créez un nouveau sketch et à l'intérieur de son répertoire, créez un sous-répertoire `data`. Téléchargez ce fichier dedans. On peut lire le contenu de ce fichier ainsi :
 
 ```java
 String[] sNotes = loadStrings("notes.txt");
