@@ -93,11 +93,11 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Tableaux d'objets
   * Tableaux comme variables d'instance
   * Objets interactifs
+  * Mise en pratique
 
 [Cours 17](cours17)
   * Références
   * Fonctions *Processing* sur les tableaux
-  * Mise en pratique
 
 [Cours 18](cours18)
   * Algorithmes : de l'idée au code
