@@ -193,7 +193,7 @@ void draw() {
   for (int i = 0; i < bandes.length; i++) {
     bandes[i].bouger();
     bandes[i].rollover(mouseX, mouseY);
-    bandes[i].afficher();
+    bandes[i].dessiner();
   }
 }
 ```
@@ -212,7 +212,7 @@ class Bande {
     mouse = false;
   }
 
-  void afficher() {
+  void dessiner() {
     if(mouse) {
       fill(255);
     } else {
