@@ -105,7 +105,7 @@ Organisons ces parties un peu plus formellement :
 
 Les parties 1 à 3 peuvent être réalisées assez directement. Nous allons voir cependant que la partie 4 qui peut sembler simple devra à son tour être découpée en sous-parties plus simple pour la mener à bien. C'est une technique qui est souvent utile dans les projets complexes.
 
-Nous avons réalisé les parties 1 et 2 de notre plan d'action. Les sections suivantes réaliserons les parties 2.i, 2.ii et 2.iii pour chacune des sous parties : créer un algorithme en pseudo-code, l'implanter, et finir par une version orientée objet. Si nous réalisons correctement notre travail, ces classes seront directement utilisables pour être copiées dans le projet de jeu directement pour réaliser l'étape 3.
+Nous avons réalisé les étapes 1 et 2 de notre plan d'action. Les sections suivantes réaliseront les étapes 2.i, 2.ii et 2.iii pour chacune des sous parties : créer un algorithme en pseudo-code, l'implanter, et finir par une version orientée objet. Si nous réalisons correctement notre travail, ces classes seront directement utilisables pour être copiées dans le projet de jeu directement pour réaliser l'étape 3.
 
 ### L'attrapeur
 
