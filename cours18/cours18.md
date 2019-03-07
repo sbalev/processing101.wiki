@@ -446,7 +446,7 @@ void draw() {
 La fonction `millis()` n'ayant plus de secrets pour vous, nous allons pouvoir nous intéresser à la création d'une classe `Chronometre`. Considérons les données requises pour un chronomètre, nous avons besoin d'un temps de départ (`start`), et de la durée pendant laquelle il doit compter (`tempsTotal`).
 
 * Données
-    - `sauvTemps`
+    - `start`
     - `tempsTotal`
 * Fonctions
     - `lancer()` pour démarrer le chronomètre
