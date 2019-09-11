@@ -265,7 +265,7 @@ On utilise les commentaires comme rappels de ce que fait une partie du code, d'u
 
 Pendant qu'on tape notre code, on voit de temps en temps des messages en rouge apparaître. Il ne faut pas paniquer avant d'avoir tapé l'instruction entière. Si le message persiste après, il faut reprendre notre instruction et corriger l'erreur de frappe. Dans la plupart des cas, le message d'erreur nous indique bien la cause. Parfois les messages d'erreur ne nous aident pas beaucoup, mais on s'habitue d'identifier et corriger les erreurs avec la pratique.
 
-![Unreachable state](unreachable_state.png)
+![Unreachable state](cours02/unreachable_state.png)
 
 <small>Source [xkcd](https://xkcd.com/2200/)</small>
 
