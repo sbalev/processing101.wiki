@@ -353,7 +353,7 @@ Pour voir les LEDs de Chip clignoter, nous n'avons qu'une instruction à ajouter
 
 ---
 
-**Exemple 13.4.** Chip suit la cible et clignote
+**Exemple 14.4.** Chip suit la cible et clignote
 
 ```java
 Chip chip;
