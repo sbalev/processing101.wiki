@@ -261,7 +261,7 @@ class Chip {
 }
 ```
 
-Quelles seront les propriétés et les fonctionnalités d'une LED ? En général une LED ne se balade pas toute seule, elle est attachée à un autre objet. C'est pourquoi elle n'aura pas sa propre position. En revanche elle aura une taille, une couleur et un état (allumée ou éteinte). Une LED doit pouvoir se dessiner. Mais où si elle n'a pas de position ? C'est Chip qui va lui dire où par rapport à sa propre position. Nos LEDs doivent également pouvoir s'allumer et s'éteindre.
+Quelles seront les propriétés et les fonctionnalités d'une LED ? En général une LED ne se balade pas toute seule, elle est attachée à un autre objet. C'est pourquoi elle n'aura pas sa propre position. En revanche elle aura une taille, une couleur et un état (allumée ou éteinte). Une LED doit pouvoir se dessiner. Mais où si elle n'a pas de position ? C'est Chip qui va lui dire où par rapport à sa propre position. Nos LEDs doivent également pouvoir s'allumer et s'éteindre. On ajoutera également une méthode permettant de vérifier si la LED est allumée.
 
 ```java
 class Led {
@@ -293,6 +293,10 @@ class Led {
   void eteindre() {
     on = false;
   }
+
+  boolean estAllumee() {
+    return on;
+  }
 }
 ```
 
@@ -304,7 +308,6 @@ Maintenant il faut modifier le code de Chip pour qu'il gère ses LEDs. Il doit l
 class Chip {
   ...
   Led ledR, ledG, ledB;
-  int ledAllumee;
 
   Chip(float x, float y, float vitesse, float largeur, color couleur) {
     ...
@@ -312,7 +315,6 @@ class Chip {
     ledR = new Led(largeur / 7, color(255, 0, 0));
     ledG = new Led(largeur / 7, color(0, 255, 0));
     ledB = new Led(largeur / 7, color(0, 0, 255));
-    ledAllumee = 0;
     ledR.allumer();
   }
 
@@ -330,18 +332,15 @@ class Chip {
   }
 
   void changerLed() {
-    if (ledAllumee == 0) {
+    if (ledR.estAllumee()) {
       ledR.eteindre();
       ledG.allumer();
-      ledAllumee = 1;
-    } else if (ledAllumee == 1) {
+    } else if (ledG.estAllumee()) {
       ledG.eteindre();
       ledB.allumer();
-      ledAllumee = 2;
-    } else if (ledAllumee == 2) {
+    } else if (ledB.estAllumee()) {
       ledB.eteindre();
       ledR.allumer();
-      ledAllumee = 0;
     }
   }
 }
