@@ -568,8 +568,6 @@ int[] notes = int(sNotes);
 
     ![Histogramme](cours15/histo_notes.png)
 
-7. Modifiez le sketch pour qu'il prenne en compte seulement les étudiants « sérieux » (notes supérieures à 5). Comment la moyenne et la distribution changent ?
-
-8. Parfois l'interactivité permet de rendre les données plus lisibles. Ajoutez des éléments d'interactivité, par exemple : lorsque la souris survole une barre, la barre change de couleur en on affiche le *pourcentage* d'étudiants ayant obtenu la note correspondante.
+7. Parfois l'interactivité permet de rendre les données plus lisibles. Ajoutez des éléments d'interactivité, par exemple : lorsque la souris survole une barre, la barre change de couleur en on affiche le *pourcentage* d'étudiants ayant obtenu la note correspondante.
 
 ---
