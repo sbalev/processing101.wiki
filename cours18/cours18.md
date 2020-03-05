@@ -69,7 +69,7 @@ Essayons maintenant de transcrire ce pseudo-code en code Processing :
 ```java
 int sum = 0;
 int n = 10;
-int i = 0;
+int i = 1;
 
 while (i <= n) {
   sum = sum + i;
@@ -109,7 +109,7 @@ Nous avons réalisé les étapes 1 et 2 de notre plan d'action. Les sections sui
 
 ### L'attrapeur
 
-C'est probablement la partie la plus facile à écrire. Savoir que notre pseudo-code s'écrit en deux ligne est une bonne indication que cette partie n'aura pas besoin d'être subdivisée plus avant.
+C'est probablement la partie la plus facile à écrire. Savoir que notre pseudo-code s'écrit en deux lignes est une bonne indication que cette partie n'aura pas besoin d'être subdivisée plus avant.
 
 **Pseudo code** Attrapeur
 
@@ -554,7 +554,7 @@ class Goutte {
   }
 
   boolean enBas() {
-    return(y > height + 4 * r);
+    return y > height + 4 * r;
   }
 
   void dessiner() {
