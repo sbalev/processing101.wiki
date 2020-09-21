@@ -84,7 +84,7 @@ rect(300, 100, 100, 100);
 
 ---
 
-**Exemple 2.3** Voici la palette de 10 couleurs que l'artiste Karel Martens a choisi pour [les cabanes de la plage du Havre](http://www.uneteauhavre2017.fr/fr/couleurs-sur-la-plage).
+**Exemple 2.3** Voici la palette de 10 couleurs que l'artiste Karel Martens a choisi pour [les cabanes de la plage du Havre](https://uneteauhavre.fr/fr/couleurs-sur-la-plage).
 
 ```java
 size(620, 120);
