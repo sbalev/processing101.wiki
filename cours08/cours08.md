@@ -461,7 +461,7 @@ void draw() {
 
 **Exercice 8.4.** En utilisant les variables et conditionnelles, modifiez le comportement de votre dessin. Quelques idées :
  * Faites bouger des objets ou faites les changer de taille. Que se passe-t-il lorsque ces objets arrivent au bord de la fenêtre ou atteignent une certaine taille ?
- * Faites changer l'apparence des éléments changer lorsque vous passez la souris dessus.
+ * Faites changer l'apparence des éléments lorsque vous passez la souris dessus.
  * Utilisez des boutons pour contrôler des objets.
  * Pourquoi ne pas programmer votre propre jeu vidéo qui met en place tous ces éléments ?
 
