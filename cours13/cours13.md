@@ -495,7 +495,7 @@ Même si on crée plusieurs objets, on a besoin d'une seule classe. Peu importe 
 
 ---
 
-**Exercice 13.4** Utilisez la classe suivante
+**Exercice 13.5** Utilisez la classe suivante
 
 ```java
 float gravite = 0.1;
@@ -540,7 +540,7 @@ pour faire plusieurs balles qui tombent et rebondissent sous l'effet de la gravi
 
 ---
 
-**Exercice 13.5.** Le sketch suivant implante un simple sélecteur de couleurs. Il utilise six boutons poussoirs pour monter / baisser le niveau des trois composantes de la couleur du fond.
+**Exercice 13.6.** Le sketch suivant implante un simple sélecteur de couleurs. Il utilise six boutons poussoirs pour monter / baisser le niveau des trois composantes de la couleur du fond.
 
 ```java
 int r = 0, g = 0, b = 0;
@@ -610,6 +610,6 @@ Jusqu'à maintenant on n'a utilisé que des méthodes qui n'ont pas de type de r
 
 ---
 
-**Exercice 13.6.** Réutilisez la classe `Bouton` de l'exercice précédent pour faire un bouton interrupteur qui allume et éteint la lumière (comme dans l'exemple 7.3).
+**Exercice 13.7.** Réutilisez la classe `Bouton` de l'exercice précédent pour faire un bouton interrupteur qui allume et éteint la lumière (comme dans l'exemple 7.3).
 
 ---
