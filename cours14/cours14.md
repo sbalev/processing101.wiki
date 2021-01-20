@@ -4,6 +4,7 @@ Nous avons vu qu'on peut instancier plusieurs objets d'une classe :
 
 ```java
 void setup() {
+  size(800, 800);
   for (int i = 0; i < 100; i++) {
     Voiture v = new Voiture(random(0, width), random(0, height), random(10),
       color(random(255), random(255), random(255)), random(20, 50));
