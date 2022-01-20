@@ -10,7 +10,7 @@ Imaginez que vous faites le programme de votre journée. Il pourrait commencer a
   * Prendre une douche
   * Boire du café
   * Prendre le petit déjeuner
-  * ~~Prendre le tram~~ Se connecter sur discord
+  * Prendre le tram
   * ...
 
 Quels *objets* sont impliqués ici ? L'objet principal c'est *vous*, un être humain, une personne. Vous avez certaines *propriétés* : peut-être mesurez-vous 195 cm, vous avez des cheveux roux, vous portez des lunettes et un nœud papillon. Vous êtes également capable de *faire* des choses : dormir et se réveiller, boire, manger, utiliser différents types de transport, etc.
