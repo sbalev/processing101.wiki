@@ -631,10 +631,12 @@ class Tortue {
 Et voici comment on peut l'utiliser pour dessiner par exemple un triangle équilatéral :
 
 ```java
+Tortue tortue;
+
 void setup() {
   size(400, 400);
   background(255);
-  Tortue tortue = new Tortue(50, 100);
+  tortue = new Tortue(50, 100);
   tortue.avancer(300);
   tortue.tourner(2 * PI / 3);
   tortue.avancer(300);
