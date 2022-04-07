@@ -668,9 +668,9 @@ void courbeKoch(int niveau, float longueur) {
 }
 ```
 
-qui dessine une courbe de Koch. Appelez la à partir de `setup()`.
+qui dessine une courbe de Koch. Appelez-la à partir de `setup()`.
 
-Dessinez maintenant le flocon de Koch qui n'est rien d'autre que combinaisons de trois courbes de Koch.
+Dessinez maintenant le flocon de Koch qui n'est rien d'autre qu'une combinaison de trois courbes de Koch.
 
 ---
 
