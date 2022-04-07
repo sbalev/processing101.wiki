@@ -123,7 +123,7 @@ int factorielle(int n, float x, float y) {
 
 **Exercice 21.1.** Rappelons la définition de la suite de Fibonacci :
 
-> F<sub>0</sub> = 0 
+> F<sub>0</sub> = 0
 >
 > F<sub>1</sub> = 1
 >
@@ -598,3 +598,80 @@ Le constructeur prend en argument le nombre de balles dans la liste. D'abord il 
 Quand on dessine une balle, on commence par dessiner les balles suivantes, s'il y en a (`suivante != null`). Et quand on bouge une balle, les balles suivantes se déplacent vers elle.
 
 Le programme principal manipule uniquement la première balle dans la liste. C'est celle-ci qui va se charger de la deuxième balle (sa `suivante`) qui à son tour ... bref, vous connaissez l'histoire.
+
+## Dessiner avec une tortue (complément)
+
+La tortue graphique est une façon de dessiner popularisée par le langage de programmation Logo. Nous avons une « tortue » que nous pouvons contrôler avec des instructions de type « tourne à `d` degrés » et « avance `p` pixels ». En se déplaçant, elle laisse une trace qui est notre dessin. Il est très facile de implanter une tortue en *Processing* :
+
+```java
+class Tortue {
+  float x, y;
+  float direction;
+
+  Tortue(float x, float y) {
+    this.x = x;
+    this.y = y;
+    direction = 0;
+  }
+
+  void tourner(float angle) {
+    direction += angle;
+  }
+
+  void avancer(float longueur) {
+    float xDestination = x + longueur * cos(direction);
+    float yDestination = y + longueur * sin(direction);
+    line(x, y, xDestination, yDestination);
+    x = xDestination;
+    y = yDestination;
+  }
+}
+```
+
+Et voici comment on peut l'utiliser pour dessiner par exemple un triangle équilatéral :
+
+```java
+void setup() {
+  size(400, 400);
+  background(255);
+  Tortue tortue = new Tortue(50, 100);
+  tortue.avancer(300);
+  tortue.tourner(2 * PI / 3);
+  tortue.avancer(300);
+  tortue.tourner(2 * PI / 3);
+  tortue.avancer(300);
+}
+```
+
+En combinant la tortue et la récursivité, on peut obtenir des résultats intéressants.
+
+---
+
+**Exercice 21.7** [La courbe de Koch](https://fr.wikipedia.org/wiki/Flocon_de_Koch) est obtenue de la façon suivante :
+
+  * Au niveau 0 c'est un simple segment de droite
+  * Pour obtenir la courbe de niveau `n`, on divise chaque segment de la courbe de niveau `n - 1` en trois et on remplace le segment du milieu par deux segments de la même longueur :
+
+![Courbe de Koch](cours21/koch.gif)
+
+Complétez la fonction suivante :
+
+```java
+void courbeKoch(int niveau, float longueur) {
+  if (niveau == 0) {
+    tortue.avancer(longueur);
+  } else {
+    // TODO
+  }
+}
+```
+
+qui dessine une courbe de Koch. Appelez la à partir de `setup()`.
+
+Dessinez maintenant le flocon de Koch qui n'est rien d'autre que combinaisons de trois courbes de Koch.
+
+---
+
+**Exercice 21.8** À l'aide de la tortue et la récursivité, dessinez d'autres courbes, par exemple celle du [dragon](https://fr.wikipedia.org/wiki/Courbe_du_dragon).
+
+---
