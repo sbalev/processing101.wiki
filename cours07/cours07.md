@@ -509,7 +509,7 @@ void draw() {
 
 <small>Source [xkcd](https://xkcd.com/1652/)</small>
 
-## Exercises++ : problème de Monty Hall
+## Exercises++
 
 Le problème de Monty Hall est un casse-tête probabiliste. [Wikipédia](https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall) donne l'énoncé suivant :
 
@@ -545,6 +545,6 @@ Jouez quelques parties. Est-ce que vous gagnez plus souvent en changeant la port
 
 ---
 
-**Exercice 7.11.** Maintenant oublions les interfaces graphiques et l'interactivité. Votre programme va faire à la fois le présentateur et le candidat. À chaque passage par `draw()`, simulez une partie avec et une partie sans sans changement de porte. Comptez le nombre de victoires dans chacun des deux cas. Au bout d'un grand nombre de parties, disons 1 million, affichez le taux de parties gagnées avec et sans changement de porte. Est-ce que vos résultats correspondent aux prédictions théoriques ?
+**Exercice 7.11.** Maintenant oublions les interfaces graphiques et l'interactivité. Votre programme va faire à la fois le présentateur et le candidat. À chaque passage par `draw()`, simulez une partie avec et une partie sans changement de porte. Comptez le nombre de victoires dans chacun des deux cas. Au bout d'un grand nombre de parties, disons 1 million, affichez le taux de parties gagnées avec et sans changement de porte. Est-ce que vos résultats correspondent aux prédictions théoriques ?
 
 ---
