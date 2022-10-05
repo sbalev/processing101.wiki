@@ -535,8 +535,7 @@ Votre programme doit :
   * Ouvrir les trois portes et afficher le résultat de la partie
   * Commencer une nouvelle partie lorsque l'utilisateur clique quelque part avec la souris
 
-Exemple :
-Au début de la partie :
+*Exemple :* Au début de la partie :
 
 ![début](cours07/debut.png)
 
