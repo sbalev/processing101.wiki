@@ -535,6 +535,19 @@ Votre programme doit :
   * Ouvrir les trois portes et afficher le résultat de la partie
   * Commencer une nouvelle partie lorsque l'utilisateur clique quelque part avec la souris
 
+Exemple :
+Au début de la partie :
+
+![début](cours07/debut.png)
+
+L'utilisateur clique sur la première porte :
+
+![milieu](cours07/milieu.png)
+
+L'utilisateur change son choix en cliquant sur la troisième porte :
+
+![fin](cours07/fin.png)
+
 Vous pouvez utiliser la fonction `text()` pour afficher un texte dans la fenêtre.
 
 Jouez quelques parties. Est-ce que vous gagnez plus souvent en changeant la porte ou sans la changer ?
