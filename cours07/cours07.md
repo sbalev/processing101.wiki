@@ -503,6 +503,48 @@ void draw() {
 }
 ```
 
+---
+
 ![et sinon ?](cours07/conditionals.png)
 
 <small>Source [xkcd](https://xkcd.com/1652/)</small>
+
+## Exercises++ : problème de Monty Hall
+
+Le problème de Monty Hall est un casse-tête probabiliste. [Wikipédia](https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall) donne l'énoncé suivant :
+
+> Le jeu oppose un présentateur à un candidat (le joueur). Ce joueur est placé devant trois portes fermées. Derrière l'une d'elles se trouve une voiture et derrière chacune des deux autres se trouve une chèvre. Il doit tout d'abord désigner une porte. Puis le présentateur doit ouvrir une porte qui n'est ni celle choisie par le candidat, ni celle cachant la voiture (le présentateur sait quelle est la bonne porte dès le début). Le candidat a alors le droit d'ouvrir la porte qu'il a choisie initialement, ou d'ouvrir la troisième porte.
+>
+> Les questions qui se posent au candidat sont :
+>
+>   1. Que doit-il faire ?
+>   2. Quelles sont ses chances de gagner la voiture en agissant au mieux ?
+
+Il est assez facile de démontrer que sans changer son choix initial, le joueur n'a qu'une chance sur trois de gagner, alors qu'en ouvrant la troisième porte, ses chances de gagner sont deux sur trois. C'est ce résultat contre-intuitif qui a rendu le problème célèbre. Notre but sera de vérifier ce résultat par simulation.
+
+---
+
+**Exercice 7.9.** Pour vous faire une idée plus claire du problème, commencez par faire un sketch qui vous permet de jouer à ce jeu. Pour vous éviter la tâche extrêmement compliquée de dessiner une chèvre, vous pouvez considérer qu'il y a un cadeau (simple carré rouge) derrière une des portes et qu'il n'y a rien derrière les deux autres. Cela ne change pas la nature du problème.
+
+Votre programme doit :
+  * Choisir une des portes au hasard et « cacher » le cadeau derrière
+  * Dessiner les trois portes fermées
+  * Demander à l'utilisateur de faire son choix initial en cliquant sur une porte
+  * Ouvrir une porte qui n'est ni celle choisie par l'utilisateur, ni celle cachant le cadeau (s'il y a deux possibilités, choisir au hasard).
+  * Demander à l'utilisateur de faire à nouveau son choix en cliquant sur une porte
+  * Ouvrir les trois portes et afficher le résultat de la partie
+  * Commencer une nouvelle partie lorsque l'utilisateur clique quelque part avec la souris
+
+Vous pouvez utiliser la fonction `text()` pour afficher un texte dans la fenêtre.
+
+Jouez quelques parties. Est-ce que vous gagnez plus souvent en changeant la porte ou sans la changer ?
+
+---
+
+**Exercice 7.10.**  Vous avez réussi ? Votre programme fait combien de lignes ? (sans compter les lignes vides et les commentaires indispensables pour rendre le code plus clair). S'il est trop long, essayez de simplifier votre logique afin de tenir dans une centaine de lignes.
+
+---
+
+**Exercice 7.11.** Maintenant oublions les interfaces graphiques et l'interactivité. Votre programme va faire à la fois le présentateur et le candidat. À chaque passage par `draw()`, simulez une partie avec et une partie sans sans changement de porte. Comptez le nombre de victoires dans chacun des deux cas. Au bout d'un grand nombre de parties, disons 1 million, affichez le taux de parties gagnées avec et sans changement de porte. Est-ce que vos résultats correspondent aux prédictions théoriques ?
+
+---
