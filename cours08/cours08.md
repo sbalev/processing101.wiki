@@ -468,3 +468,21 @@ void draw() {
 Vous pouvez vous inspirer des exemples vus en cours, mais surtout utilisez votre imagination pour appliquer les techniques acquises jusqu'à maintenant !
 
 ---
+
+
+## Exercices++
+
+---
+
+**Exercice 8.5.**
+
+Réalisez d'autres mouvements intéressants, par exemple :
+
+  * Mouvement circulaire à vitesse angulaire constante
+    ![circulaire](cours08/circulaire.gif)
+  * Mouvement en zigzag
+    ![zigzag](cours08/zigzag.gif)
+  * Descente d'une pente sous l'effet de la gravité
+    ![pente](cours08/pente.gif)
+  * etc.
+---
