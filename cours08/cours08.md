@@ -474,9 +474,7 @@ Vous pouvez vous inspirer des exemples vus en cours, mais surtout utilisez votre
 
 ---
 
-**Exercice 8.5.**
-
-Réalisez d'autres mouvements intéressants, par exemple :
+**Exercice 8.5.** Réalisez d'autres mouvements intéressants, par exemple :
 
   * Mouvement circulaire à vitesse angulaire constante
     ![circulaire](cours08/circulaire.gif)
@@ -485,4 +483,17 @@ Réalisez d'autres mouvements intéressants, par exemple :
   * Descente d'une pente sous l'effet de la gravité
     ![pente](cours08/pente.gif)
   * etc.
+
+---
+
+**Exercice 8.6.** Simulez un tir de canon. Dans un premier temps, placez une cible à une distance aléatoire du canon et donnez à l'utilisateur la possibilité de régler l'angle et la vitesse du tir en utilisant les flèches du clavier. Visualisez la vitesse et l'angle par une ligne.
+
+![visée](cours08/visee.gif)
+
+Quand l'utilisateur est prêt et appuie sur la touche « Entrée », lancez le tir. *Indication :* en utilisant l'angle du tir, décomposez  la vitesse initiale sur les deux axes. Vous pouvez ignorer la résistance de l'air et considérer que la vitesse horizontale reste constante. En revanche, la gravité tire la balle vers le bas.
+
+Quand la balle touche la terre, vérifiez si la balle a touché la cible. Si c'est le cas, recommencez avec une nouvelle cible, sinon, proposez à l’utilisateur de réessayer avec la même cible.
+
+![tir](cours08/tir.gif)
+
 ---
