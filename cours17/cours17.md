@@ -436,3 +436,66 @@ void draw() {
 ```
 
 ---
+
+Quand vous utilisez une boucle for-each pour parcourir une liste, vous ne devez pas ajouter ni retirer des éléments à l'intérieur de la boucle. Pour illustrer cela, supposons que nous voulons supprimer toutes les perles rouges de notre collier lorsque l'utilisateur clique avec la souris. Faisons une première tentative :
+
+```java
+void mousePressed() {
+  for (Perle perle : collier) {
+    if (perle.getCouleur() == color(255, 0, 0)) {
+      collier.remove(perle);
+    }
+  }
+}
+```
+
+En exécutant, on constate que le programme plante avec une `ConcurrentModificationException`. Peut-être qu'une bonne vieille boucle `for` classique fera l'affaire ?
+
+```java
+void mousePressed() {
+  for (int i = 0; i < collier.size(); i++) {
+    if (collier.get(i).getCouleur() == color(255, 0, 0)) {
+      collier.remove(i);
+    }
+  }
+}
+```
+
+Maintenant on supprime *certaines* mais pas *toutes* les perles rouges. Avant de continuer à lire, essayez d'expliquer pourquoi.
+
+En effet, supposons que les perles `i` et `i + 1` sont toutes les deux rouges. En supprimant la perle `i`, les perles suivantes sont décalées à gauche. Ainsi la perle `i + 1` prend la position `i` et elle ne sera pas supprimée. Il ne faut donc pas que notre `i` avance si on supprime la perle :
+
+```java
+void mousePressed() {
+  int i = 0;
+  while (i < collier.size()) {
+    if (collier.get(i).getCouleur() == color(255, 0, 0)) {
+      collier.remove(i);
+    } else {
+      i++;
+    }
+  }
+}
+```
+
+Une autre façon de ne pas sauter des perles rouges est de faire le parcours de droite à gauche :
+
+```java
+void mousePressed() {
+  for (int i = collier.size() - 1; i >= 0; i--) {
+    if (collier.get(i).getCouleur() == color(255, 0, 0)) {
+      collier.remove(i);
+    }
+  }
+}
+```
+
+Nous ne pouvons pas résister à la tentation de vous montrer une dernière façon de supprimer les perles rouges sans même utiliser une boucle explicitement :
+
+```java
+void mousePressed() {
+  collier.removeIf(p -> p.getCouleur() == color(255, 0, 0));
+}
+```
+
+Nous nous passerons d'explications car la technique de *programmation fonctionnelle* utilisée ici est au-delà de la portée de ce cours.
