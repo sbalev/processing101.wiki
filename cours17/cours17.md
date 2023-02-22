@@ -290,4 +290,53 @@ class Balle {
 
 # Listes
 
-Un autre moyen d'avoir un tableau « redimensionnable » consiste à utiliser un objet spécial nommé `ArrayList`, mais nous en parlerons par la suite.
+Un autre moyen d'avoir un tableau « redimensionnable » consiste à utiliser une classe spéciale nommée `ArrayList` qui fait partie de la bibliothèque standard de Java. Elle « cache » à l'intérieur un tableau et s'occupe à le redimensionner quand c'est nécessaire. Ainsi on peut aisément ajouter ou retirer des éléments n'importe où dans la liste. On déclare et initialise une liste ainsi :
+
+```java
+ArrayList<Voiture> voitures = new ArrayList();
+```
+
+`ArrayList` est ce qu'on appelle un *type générique*. Le type entre `<` et `>` est celui des objets stockés dans la liste. Si on veut une liste de balles, on utilisera `ArrayList<Balle>` bien sûr. Petite particularité, on ne peut pas stocker des valeurs des types primitifs dans une `ArrayList`. Par exemple, `ArrayList<int>` ne marche pas. Pour stocker des nombres, on peut utiliser les classes `IntList` et `FloatList` de Processing qui ont un fonctionnement similaire.
+
+Pour ajouter un élément à la fin de la liste, on utilise la méthode add :
+
+```java
+Voiture v = new Voiture();
+voitures.add(v);
+```
+
+ou simplement
+
+```java
+voitures.add(new Voiture());
+```
+
+La méthode `size()` nous donne la taille (le nombre d'éléments) d'une liste. Pour accéder à un élément à une position donnée, on utilise la méthode `get()`. Comme pour les tableaux, les positions vont de `0` à `size() - 1`. Ainsi, pour parcourir tous les éléments d'une liste, on peut utiliser la boucle suivante :
+
+```java
+for (int i = 0; i < voitures.size(); i++) {
+    Voiture v = voitures.get(i);
+    v.bouger();
+    v.dessiner();
+}
+```
+
+Pour retirer des éléments, on utilise la méthode `remove()`. Par exemple, pour retirer le premier et le dernier élément d'une liste, on peut faire :
+
+```java
+if (!voitures.isEmpty()) {
+    voitures.remove(0);
+}if (!voitures.isEmpty()) {
+    voitures.remove(voitures.size() - 1);
+}
+```
+
+La classe `ArrayList` possède beaucoup d'autres méthodes utiles. La documentation complète se trouve [ici](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html).
+
+---
+
+**Exercice 17.3** Refaites l'exemple 17.1 en utilisant une `ArrayList` à la place du tableau.
+
+---
+
+# Boucle for-each
