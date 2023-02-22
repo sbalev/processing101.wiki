@@ -326,7 +326,8 @@ Pour retirer des éléments, on utilise la méthode `remove()`. Par exemple, pou
 ```java
 if (!voitures.isEmpty()) {
   voitures.remove(0);
-}if (!voitures.isEmpty()) {
+}
+if (!voitures.isEmpty()) {
   voitures.remove(voitures.size() - 1);
 }
 ```
@@ -437,7 +438,7 @@ void draw() {
 
 ---
 
-Quand vous utilisez une boucle for-each pour parcourir une liste, vous ne devez pas ajouter ni retirer des éléments à l'intérieur de la boucle. Pour illustrer cela, supposons que nous voulons supprimer toutes les perles rouges de notre collier lorsque l'utilisateur clique avec la souris. Faisons une première tentative :
+Quand vous utilisez une boucle for-each pour parcourir une liste, vous ne devez ni ajouter ni retirer des éléments à l'intérieur de la boucle. Pour illustrer cela, supposons que nous voulons supprimer toutes les perles rouges de notre collier lorsque l'utilisateur clique avec la souris. Faisons une première tentative :
 
 ```java
 void mousePressed() {
@@ -499,3 +500,53 @@ void mousePressed() {
 ```
 
 Nous nous passerons d'explications car la technique de *programmation fonctionnelle* utilisée ici est au-delà de la portée de ce cours.
+
+---
+
+**Exercice 17.4** Utilisez la classe suivante :
+
+```java
+class Cercle {
+  float x, y, rayon;
+  color couleur;
+
+  Cercle(float x, float y, float rayon, color couleur) {
+    this.x = x;
+    this.y = y;
+    this.rayon = rayon;
+    this.couleur = couleur;
+  }
+
+  Cercle (float x, float y) {
+    this(x, y, random(10, 50), color(random(255), random(255), random(255)));
+  }
+
+  void dessiner() {
+    noStroke();
+    fill(couleur);
+    ellipseMode(RADIUS);
+    circle(x, y, rayon);
+  }
+
+  boolean estDedans(float mx, float my) {
+    return dist(x, y, mx, my) < rayon;
+  }
+}
+```
+Stockez des cercles dans une liste initialement vide et dessinez-les. Lorsque l'utilisateur clique avec le bouton gauche de la souris, un nouveau cercle apparaît. S'il clique sur un cercle existant avec le bouton droit, il disparaît.
+
+```java
+void mousePressed() {
+  if (mouseButton == LEFT) {
+    // TODO: ajouter un cercle à la position de la souris
+  } else if (mouseButton == RIGHT) {
+    // TODO: supprimer les cercles sur lesquels on a cliqué
+  }
+}
+```
+
+---
+
+**Exercice 17.5** Reprenez la classe `Snake` de l'exemple 16.4. Remplacez les deux tableaux `xpos` et `ypos` par une `ArrayList<Cercle>`. Ajoutez des méthodes qui permettent à la créature de s'allonger ou de se raccourcir. Faites-la manger quelque chose et changez sa taille en fonction de sa satiété.
+
+---
