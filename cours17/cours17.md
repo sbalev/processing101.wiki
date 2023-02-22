@@ -288,6 +288,6 @@ class Balle {
 }
 ```
 
-Un autre moyen d'avoir un tableau « redimensionnable » consiste à utiliser un objet spécial nommé `ArrayList`, mais nous en parlerons par la suite.
+# Listes
 
----
+Un autre moyen d'avoir un tableau « redimensionnable » consiste à utiliser un objet spécial nommé `ArrayList`, mais nous en parlerons par la suite.
