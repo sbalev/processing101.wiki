@@ -315,9 +315,9 @@ La méthode `size()` nous donne la taille (le nombre d'éléments) d'une liste.
 
 ```java
 for (int i = 0; i < voitures.size(); i++) {
-    Voiture v = voitures.get(i);
-    v.bouger();
-    v.dessiner();
+  Voiture v = voitures.get(i);
+  v.bouger();
+  v.dessiner();
 }
 ```
 
@@ -325,9 +325,9 @@ Pour retirer des éléments, on utilise la méthode `remove()`. Par exemple, pou
 
 ```java
 if (!voitures.isEmpty()) {
-    voitures.remove(0);
+  voitures.remove(0);
 }if (!voitures.isEmpty()) {
-    voitures.remove(voitures.size() - 1);
+  voitures.remove(voitures.size() - 1);
 }
 ```
 
@@ -340,3 +340,99 @@ La classe `ArrayList` possède beaucoup d'autres méthodes utiles. La documentat
 ---
 
 # Boucle for-each
+
+Nous nous sommes déjà habitués de parcourir les tableaux (et maintenant les listes) avec une boucle `for` qui fait varier un indice :
+
+```java
+int[] nombres = {1, 2, 3, 4, 5};
+int somme = 0;
+for (int i = 0; i < nombres.length; i++) {
+  somme += nombres[i];
+}
+```
+
+La boucle `for` existe sous une autre forme permettant d'écrire la même chose de façon plus concise et élégante :
+
+```java
+for (int x : nombres) {
+  somme += x;
+}
+```
+
+On lit « pour chaque `x` appartenant à `nombres`, ajouter `x` à `somme` ». Cette boucle fait `nombres.length` itérations. À chaque itération `x` prend la valeur d'un élément du tableau. Attention, `x` est juste une variable locale qui est initialisée avec la valeur d'une cellule du tableau au début de chaque itération. Si vous la modifiez, cela n'a aucun effet sur le tableau. Par exemple, si vous voulez mettre à zéro tous les éléments du tableau, la boucle
+
+```java
+for (int x : nombres) {
+  x = 0;
+}
+```
+
+ne fera pas l'affaire. Pour faire cela, il faut utiliser la bonne vieille boucle `for` avec indice.
+
+La boucle for-each marche également avec des tableaux d'objets, par exemple :
+
+```java
+for (Voiture v : voitures) {
+  v.bouger();
+  v.dessiner();
+}
+```
+
+De la même façon que pour les types primitifs, à chaque itération `v` est une copie d'une cellule du tableau, c'est-à-dire une référence vers le même objet. N'essayez donc pas d'initialiser votre tableau avec quelque chose comme
+
+```java
+for (Voiture v : voitures) {
+  v = new Voiture();
+}
+```
+
+Cela ne marche pas !
+
+On peut utiliser la même boucle for-each pour parcourir des listes. L'exemple suivant illustre cela.
+
+---
+
+**Exemple 17.2** Collier de perles rouges et bleues.
+
+```java
+class Perle {
+  color couleur;
+
+  Perle() {
+    if (random(1) < 0.5) {
+      couleur = color(255, 0, 0);
+    } else {
+      couleur = color(0, 0, 255);
+    }
+  }
+
+  color getCouleur() {
+    return couleur;
+  }
+}
+```
+
+```java
+ArrayList<Perle> collier = new ArrayList();
+
+void setup() {
+  size(800, 200);
+  for (int i = 0; i < 50; i++) {
+    collier.add(new Perle());
+  }
+}
+
+void draw() {
+  background(255);
+  float taille = float(width) / collier.size();
+  float x = taille / 2;
+  noStroke();
+  for (Perle perle : collier) {
+    fill(perle.getCouleur());
+    circle(x, height / 2, taille);
+    x += taille;
+  }
+}
+```
+
+---
