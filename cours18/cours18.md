@@ -845,7 +845,11 @@ Le code complet des classes est dans le dépôt principal.
 
 ---
 
-**Exercice 18.10** Implantez un mécanisme de score pour le jeu. Le joueur commence avec 10 points. Pour chaque goutte qui atteint le bas de l'écran, le score est décrémenté de 1. Si 1000 gouttes sans que le score atteigne 0 un nouveau niveau commence avec des gouttes plus rapides. Si 10 gouttes atteignent le sol pendant un niveau, le joueur perd. Montrez le score sous la forme d'une pile de rectangles sur le côté de l'écran. *Ne cherchez pas à implanter toutes ces caractéristiques en une fois !!*
+**Exercice 18.10** Nous avons implanté un tableau de taille limitée mais variable en utilisant la variable `totalGouttes`. Nous avons également « triché » légèrement en laissant les gouttes attrapées dans le tableau et en les cachant. Utilisez une `ArrayList` à la place du tableau pour stocker les gouttes. Cela vous permettra d'ajouter les nouvelles gouttes plus facilement, ainsi que de retirer les gouttes attrapés ou ratées.
+
+---
+
+**Exercice 18.11** Implantez un mécanisme de score pour le jeu. Le joueur commence avec 10 points. Pour chaque goutte qui atteint le bas de l'écran, le score est décrémenté de 1. Si 1000 gouttes sans que le score atteigne 0 un nouveau niveau commence avec des gouttes plus rapides. Si 10 gouttes atteignent le sol pendant un niveau, le joueur perd. Montrez le score sous la forme d'une pile de rectangles sur le côté de l'écran. *Ne cherchez pas à implanter toutes ces caractéristiques en une fois !!*
 
 ## Conclusion
 
