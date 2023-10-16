@@ -488,6 +488,24 @@ N = 8 ![8x8](cours10/8x8.png) N = 11 ![11x11](cours10/11x11.png)
 
 ---
 
-**Exercice 10.7.** Ajoutez *quelque-chose* à votre créature en utilisant une boucle `for` ou `while`. Y-a-t'il des éléments de votre créature qui pourraient être réécris plus efficacement avec une boucle ?
+**Exercice 10.7. (facultatif)** Le rugby a un système de scores différent de la plupart des sports. Au lieu d'avancer point par point, le score avance :
+  * de 3 points pour un drop ou une pénalité ;
+  * de 5 points pour un essai non transformé ;
+  * de 7 points pour un essai transforme.
+
+Calculez le nombre de façons dont un score donné peut être réalisé. Par exemple, il y a 6 façons différentes de faire le score 28 :
+
+|     |Drops/Pénalités x3|Essais non transf x5|Essais transf x7|
+|----:|-----------------:|-------------------:|---------------:|
+|    1|                 0|                   0|               4|
+|    2|                 1|                   5|               0|
+|    3|                 2|                   3|               1|
+|    4|                 3|                   1|               2|
+|    5|                 6|                   2|               0|
+|    6|                 7|                   0|               1|
+
+---
+
+**Exercice 10.8.** Ajoutez *quelque-chose* à votre créature en utilisant une boucle `for` ou `while`. Y-a-t'il des éléments de votre créature qui pourraient être réécris plus efficacement avec une boucle ?
 
 ---
