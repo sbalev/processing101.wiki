@@ -491,7 +491,7 @@ N = 8 ![8x8](cours10/8x8.png) N = 11 ![11x11](cours10/11x11.png)
 **Exercice 10.7. (facultatif)** Le rugby a un système de scores différent de la plupart des sports. Au lieu d'avancer point par point, le score avance :
   * de 3 points pour un drop ou une pénalité ;
   * de 5 points pour un essai non transformé ;
-  * de 7 points pour un essai transforme.
+  * de 7 points pour un essai transformé.
 
 Calculez le nombre de façons dont un score donné peut être réalisé. Par exemple, il y a 6 façons différentes de faire le score 28 :
 
