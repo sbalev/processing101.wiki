@@ -6,7 +6,7 @@ Jusqu'à présent, nos exemples et programmes en Processing ont toujours été c
 
 En effet, l'intérêt de Processing réside en sa capacité à créer des croquis efficaces avec très peu de code. Mais plus nous allons continuer, plus nos projets seront complexes, communication réseau, traitement d'image, gestion des fichiers... Nous passerons de la centaine de lignes aux milliers ! En d'autres termes nous n'allons plus écrire des paragraphes, mais des essais, voir des livres ! Il serait difficile de tout placer directement dans `setup()` et `draw()`.
 
-Les *fonctions* sont un moyen d'extraire des parties de nos programmes et les séparer en pièces *modulaires*, rendant notre code plus facile à lire, ainsi qu'à comprendre et utiliser. Considérons un instant le jeu *Space Invaders*. Les étapes de `draw()` pourraient être les suivantes :
+Les *fonctions* sont un moyen d'extraire des parties de nos programmes et les séparer en pièces *modulaires*, rendant notre code plus facile à lire, ainsi qu'à comprendre et (ré-)utiliser. Considérons un instant le jeu *Space Invaders*. Les étapes de `draw()` pourraient être les suivantes :
 
 - Effacer le fond,
 - Dessiner le vaisseau spatial,
