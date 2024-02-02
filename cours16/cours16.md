@@ -475,7 +475,7 @@ class Snake {
 **Exercice 16.6.** Il est temps de multiplier les Chips ou plutôt vos propres créatures ! Voici quelques idées :
 
   * Réalisez une classe qui permet de dessiner vos créatures. Elle doit être paramétrable, de façon à produire des objets d'une taille donnée, à une position donnée, avec une couleur principale distincte. Chaque créature pourrait éventuellement être composée de plusieurs parties (pensez aux serpents ou aux LEDs de Chip).
-  * Dans un programme principal instanciez au moins <a title="En binaire !">1001</a> objets de petite taille que vous placerez à des positions aléatoires.
+  * Dans un programme principal instanciez au moins [1001]("en binaire") objets de petite taille que vous placerez à des positions aléatoires.
   * Animez vos créatures. Ajoutez à votre classe des attributs (par exemple vitesse, direction, accélération etc.) et des méthodes (par exemple se déplacer en ligne droite, accélérer, ralentir, rebondir du bord de la fenêtre ou passer de l'autre coté, se déplacer vers une position donnée etc.). Que ça bouge !
   * Faites réagir vos créatures à la souris, faites-les interagir entre elles et créer un mouvement collectif.
 
