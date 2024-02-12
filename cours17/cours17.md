@@ -553,3 +553,143 @@ void mousePressed() {
 
 # Automates cellulaires 1D et représentation binaire
 
+# Automates Cellulaires 1D
+
+Un *automate cellulaire* est fait d'un ensemble de *cellules* ayant un ensemble fini d'*états* et d'un ensemble fini de
+*règles* d'évolution sur ces cellules en fonction de leur état de celui des cellules *voisines*.
+
+Les cellules sont en général organisées en grille en une, deux, trois dimensions, mais d'autres types de pavage ou
+d'organisation existent. Nous allons nous intéresser à la version la plus simple en une dimension où la grille n'est
+qu'un tableau linéaire de cellules. Chaque cellule aura donc deux voisines (mais des versions plus avancées peuvent
+regarder le voisinage à plus d'une cellule de distance). De plus nous allons nous restreindre à deux états, *allumé* ou
+*éteint*. Notre représentation sera donc un tableau d'entiers dont les valeurs seront soit 0 (éteint) soit 1 (nous
+aurions pu utiliser des booléens, mais pour des raisons pratiques, et pour l'évolution future du code, les entiers
+seront plus pratiques).
+
+L'automate évolue dans le temps : à chaque étape on regarde l'état de chaque cellule et de son voisinage, et on applique
+les règles d'évolution. Par exemple une règle pourrait être "quand une cellule éteinte est entourée de deux cellules
+allumée, elle s'allume".
+
+Si on part d'un tableau de cellules éteintes avec une seule cellule allumée au centre, et qu'on dessine l'évolution du
+tableau en lignes successives, on peut obtenir ce genre de motif (chaque ligne représente une étape de temps) :
+
+![Règle 82](https://github.com/sbalev/processing101/assets/264649/290e6b2b-b46b-4fd2-ad99-93f101dace3d)
+
+Ou encore :
+
+![Règle 30](https://github.com/sbalev/processing101/assets/264649/fd17b099-c57c-4a25-a0b9-ef577481ce63)
+
+Ce genre de motif se retrouve dans la nature et peuvent donc être simulés par les automate cellulaires 1D :
+
+![Toison D'Or (au poison mortel et sans antidote!)](https://github.com/sbalev/processing101/assets/264649/66886c4b-f9f7-4136-934d-2a742ada4b39)
+
+## Règles d'évolution et notation binaire
+
+Pour définir les règles d'évolution, on peut noter l'état d'une cellule et de ses deux voisines, ainsi que l'état que
+devrait prendre la cellule en fonction :
+
+| 111 | 110 | 101 | 100 | 011 | 010 | 001 | 000 | 
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 1   | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+
+Notre règle d'évolution serait ici `01101110` comme le montre la seconde ligne de la table, et les valeurs de la
+première ligne indiquent les *voisinages*. Ainsi la valeur `101` par exemple  correspondrait à l'état d'une cellule
+éteinte et deux voisines allumées. La règle dirait alors de d'allumer la cellule au temps `t+1` car il y a un `1` dans
+la colonne `101` de la table.
+
+On peut noter ques les valeurs de cette table correspondent à des chiffres en binaire. Ceux de la première ligne sont
+les chiffres de 0 à 7. Ceux de la seconde ligne forment un chiffre binaire sur 8 bits, dans cet exemple `10100000` en
+binaire vaut `80` en décimal.
+
+Ainsi, si on a le voisinage `101`, soit `5` en binaire, on va chercher le 5 bit du nombre `80` qui est à 1 donc on
+allume la cellule à l'étape `t+1`. De ce fait nos règles d'évolutions peuvent être définies avec des nombre entre 0 et
+255 puisqu'on a 8 bits.
+
+La question qui se pose désormais est comment travailler en binaire avec Java ? 
+
+### Définir le voisinage en binaire et opérateurs binaires
+
+L'opérateur `<<` permet de faire un décalage de bits. `1 << 2` va décaler tous les bits de la valeur `1` de deux rangs
+vers la gauche. Ainsi, la `1` en décimal s'écrit aussi `001` en binaire, mais `1 << 2` vaudra `100` en binaire, soit `4`
+en décimal.
+
+L'opérateur `|` permet de faire un `ou` bit à bit sur deux opérandes. L'opération `ou` est appliquée sur chaque bit
+pour produire le résultat. Par exemple `0110 | 0101` vaudra `0111`, en d'autres termes dès qu'il y a un 1 dans l'un ou
+l'autre des opérandes, le résultat contient un 1 :
+
+| résultat   |  0  |  1  |   1  |  1  |
+| ---------: | :-: | :-: |  :-: | :-: |
+| opérande 1 |  0  |  1  |   1  |  0  |
+| opérande 2 |  0  |  1  |   0  |  1  |
+
+De la même façon, l'opérateur `&` permet de faire le `et` bit à bit, il faut qu'il y ait un 1 dans les deux opérandes
+pour que le résultat contiennent un 1 :
+
+| résultat   |  0  |  1  |   0  |  0  |
+| ---------: | :-: | :-: |  :-: | :-: |
+| opérande 1 |  0  |  1  |   1  |  0  |
+| opérande 2 |  0  |  1  |   0  |  1  |
+
+Ainsi, si nous avons un tableau de cellules `t` ne contenant que des 0 ou des 1, et que nous considérons la cellule `i`
+l'opération (si i-1 et i+1 sont des cellules valides) :
+
+```java
+int bit = (t[i-1] << 2) | (t[i] << 1) | (t[i]);
+```
+
+Produira dans `bit` une valeur entre 0 et 7. `t[i-1]` est la cellule voisine de gauche, `t[i+1]` celle de droite. Si
+`t[i-1]` vaut 1, alors `t[i-1]<<2` vaudra en binaire `100`. Si `t[i]` vaut 1, alors `t[i] << 1` vaudra en binaire `010`
+et si `t[i+1]` vaut 1, alors en binaire il vaudra `001`. L'opération `100 | 010` vaut `110` et l'opération `110 | 001`
+vaut `111` en binaire. 
+
+### Obtenir l'évolution d'une règle en binaire
+
+Nous avons désormais le numéro du bit dans la règle, mais comment savoir si il vaut 0 ou 1 ? On peut utiliser une fois 
+de plus le décalage, mais dans l'autre sens. L'opérateur `>>` réalise le décalage de bits vers la droite. Ainsi si `bit`
+vaut `5`, et que `regle` contient la règle en binaire, par exemple `101000001`, alors `regle >> bit` donnera en binaire 
+`00000101` (5 bits à droite disparaissent, 5 bits à gauche apparaissent et valent automatiquement 0). Le cinquième bit 
+est désormais le premier. 
+
+Comment isoler ce bit pour l'obtenir ? On peut utiliser le `et` binaire : `(regle >> bit) & 1`. Dans notre exemple, 
+cela reviendrait à faire :
+
+| résultat   |  0  |  0  |   0  |  0  |  0  |  0  |  0  |  1  |
+| ---------: | :-: | :-: |  :-: | :-: | :-: | :-: | :-: | :-: |
+| opérande 1 |  0  |  0  |   0  |  0  |  0  |  1  |  0  |  1  |
+| opérande 2 |  0  |  0  |   0  |  0  |  0  |  0  |  0  |  1  |
+
+Le code complet pour obtenir la valeur d'évolution d'une cellule connaissant son voisinage et la règle d'évolution
+serait donc :
+
+```java
+int bit = (t[i-1] << 2) | (t[i] << 1) | (t[i]);
+int resulat = (regle >> bit) & 1;
+```
+
+## Réaliser l'automate et conditions périodiques
+
+Nous pouvons représenter l'état de l'automate avec un tableau à une dimension, mais nous ne pouvons pas calculer l'état
+suivant "sur place" dans ce tableau. En effet, chaque cellule à besoin de la valeur des ses deux voisines et au moins
+l'un des voisins serait "écrasé" durant l'opération. Il nous faudra donc deux tableaux : l'un avec l'état courant au
+temps `t` et l'autre avec le résultat pour l'état suivant au temps `t+1`. Nous pourrons ensuite "échanger" les
+références de ces deux tableaux pour continuer. 
+
+De plus la première cellule et la dernière n'ont pas de voisines à gauche ou respectivement à droite. Il serait
+intéressant d'avoir ce que l'on appelle des *conditions périodiques* c'est à dire que la voisine de la dernière cellule
+est la première et inversement. En d'autres termes, notre tableau pourrait apparaître comme faisant une boucle sur lui
+même. Pour cela, nous pouvons utiliser notre ami *modulo*. Par exemple la fonction :
+
+```java
+int cellule(int[] etat, int i) {
+    return etat[(i + etat.length) % etat.length];
+}
+```
+
+Retourne toujours des valeurs de cellules existantes. Si `i` vaut `-1` elle renverra la cellule `etat.length-1`, et si
+`i` vaut `etat.length`, elle renverra `0`.
+
+**Exercice 17.6** Mettez en oeuvre les techniques vues ci-dessus pour, étant donné une règle sous la forme d'un entier entre 0 et 255,
+réaliser son développement en automate cellulaire 1D.
+
+![Règle 86](https://github.com/sbalev/processing101/assets/264649/f8de8d4a-35a1-459e-be83-817181244da7)
+
