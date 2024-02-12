@@ -689,7 +689,7 @@ Retourne toujours des valeurs de cellules existantes. Si `i` vaut `-1` elle renv
 ---
 
 **Exercice 17.6** Mettez en oeuvre les techniques vues ci-dessus pour, étant donné une règle sous la forme d'un entier entre 0 et 255,
-réaliser son développement en automate cellulaire 1D.
+réaliser son développement en automate cellulaire 1D. Vous pouvew par exemple tester la règle 86 :
 
 ![Règle 86](https://github.com/sbalev/processing101/assets/264649/f8de8d4a-35a1-459e-be83-817181244da7)
 
