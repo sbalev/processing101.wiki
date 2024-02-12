@@ -686,6 +686,8 @@ int cellule(int[] etat, int i) {
 Retourne toujours des valeurs de cellules existantes. Si `i` vaut `-1` elle renverra la cellule `etat.length-1`, et si
 `i` vaut `etat.length`, elle renverra `0`.
 
+---
+
 **Exercice 17.6** Mettez en oeuvre les techniques vues ci-dessus pour, étant donné une règle sous la forme d'un entier entre 0 et 255,
 réaliser son développement en automate cellulaire 1D.
 
