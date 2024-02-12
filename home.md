@@ -100,6 +100,7 @@ Le cours est largement basé sur le livre [Learning Processing - A Beginner’s 
   * Fonctions *Processing* sur les tableaux
   * Listes
   * Boucle for-each
+  * Opérateurs binaires
 
 [Cours 18](cours18)
   * Algorithmes : de l'idée au code
