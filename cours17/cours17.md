@@ -621,7 +621,7 @@ l'autre des opérandes, le résultat contient un 1 :
 | opérande 2 |  0  |  1  |   0  |  1  |
 
 De la même façon, l'opérateur `&` permet de faire le `et` bit à bit, il faut qu'il y ait un 1 dans les deux opérandes
-pour que le résultat contiennent un 1 :
+pour que le résultat contienne un 1 :
 
 | résultat   |  0  |  1  |   0  |  0  |
 | ---------: | :-: | :-: |  :-: | :-: |
