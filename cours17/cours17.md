@@ -551,7 +551,7 @@ void mousePressed() {
 
 ---
 
-# Automates cellulaires 1D et représentation binaire
+# Opérateurs binaires et Automates cellulaires 1D
 
 Un *automate cellulaire* est fait d'un ensemble de *cellules* ayant un ensemble fini d'*états* et d'un ensemble fini de
 *règles* d'évolution sur ces cellules en fonction de leur état de celui des cellules *voisines*.
