@@ -550,3 +550,6 @@ void mousePressed() {
 **Exercice 17.5** Reprenez la classe `Snake` de l'exemple 16.4. Remplacez les deux tableaux `xpos` et `ypos` par une `ArrayList<Cercle>`. Ajoutez des méthodes qui permettent à la créature de s'allonger ou de se raccourcir. Faites-la manger quelque chose et changez sa taille en fonction de sa satiété.
 
 ---
+
+# Automates cellulaires 1D et représentation binaire
+
