@@ -577,7 +577,7 @@ Ou encore :
 
 ![Règle 30](https://github.com/sbalev/processing101/assets/264649/fd17b099-c57c-4a25-a0b9-ef577481ce63)
 
-Ce genre de motif se retrouve dans la nature et peuvent donc être simulés par les automate cellulaires 1D :
+Ce genre de motif se retrouve dans la nature et peuvent donc être simulés par les automates cellulaires 1D :
 
 ![Toison D'Or (au poison mortel et sans antidote!)](https://github.com/sbalev/processing101/assets/264649/66886c4b-f9f7-4136-934d-2a742ada4b39)
 
