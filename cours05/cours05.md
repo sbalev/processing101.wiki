@@ -119,7 +119,7 @@ void mousePressed() {
 
   // la tête
   fill(couleurCorps);
-  hauteurTete = random(largeur / 4, 3 * largeur / 4);
+  hauteurTete = random(largeur / 4, 3 * largeur / 2);
   arc(mouseX, mouseY - 5, largeur, 2 * hauteurTete, -PI, 0, CHORD);
 
   // la caméra
